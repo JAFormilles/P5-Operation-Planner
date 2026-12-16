@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P5 Operation Planner</title>
+    <link rel="icon" type="image/png" href="data:image/png;base64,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">
+    <style>
+        :root { --accent: #6DA4CF;
+            --bg: color-mix(in srgb, var(--accent) 3%, #090a0c); --bar: color-mix(in srgb, var(--accent) 9%, #0e1216);
+            --group: color-mix(in srgb, var(--accent) 5%, #0c0f13); --btn: color-mix(in srgb, var(--accent) 14%, #0f141a);
+            --deep: color-mix(in srgb, var(--accent) 2%, #040506); --dot: color-mix(in srgb, var(--accent) 15%, #06080a);
+            --active: color-mix(in srgb, var(--accent) 52%, #000); --text: color-mix(in srgb, var(--accent) 25%, #fff); }
+        body { margin: 0; font-family: 'Courier New', Courier, monospace; background: var(--bg); color: var(--text); overflow: hidden; display: flex; flex-direction: column; height: 100vh; width: 100vw; }
+        #toolbar { background: var(--bar); padding: 10px 15px; display: flex; flex-direction: column; gap: 10px; border-bottom: 3px solid var(--accent); z-index: 10; box-shadow: 0 4px 10px rgba(0,0,0,0.8); }
+        .toolbar-row { display: flex; width: 100%; gap: 10px; align-items: center; flex-wrap: wrap; }
+        .title { color: var(--accent); margin-right: 15px; font-size: 1.2em; text-transform: uppercase; letter-spacing: 2px; text-shadow: 1px 1px 0 #000; }
+        
+        button, select, .file-label, input[type="text"] { 
+            background: var(--btn); color: var(--text); border: 1px solid var(--accent); padding: 6px 12px; 
+            font-weight: bold; font-family: inherit; font-size: 0.8em; 
+            text-transform: uppercase; letter-spacing: 1px; transition: all 0.1s; 
+        }
+        button { cursor: pointer; display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; }
+        button:hover, select:hover, .file-label:hover { background: var(--accent); color: #fff; }
+        button:active { transform: translateY(2px); }
+        button.active-mode { background: var(--active); color: #fff; border-color: var(--accent); box-shadow: inset 0 0 8px rgba(0,0,0,0.5); }
+        
+        .separator { width: 2px; height: 25px; background: var(--accent); margin: 0 5px; opacity: 0.5; }
+        .tool-group { display: flex; align-items: center; gap: 6px; background: var(--group); padding: 4px 8px; border: 1px solid var(--accent); border-radius: 4px; }
+        .sys-group { margin-left: auto; display: flex; gap: 6px; }
+        
+        input[type="checkbox"] { accent-color: var(--accent); cursor: pointer; }
+        input[type="file"] { display: none; }
+        input[type="color"] { cursor: pointer; padding: 0; border: 1px solid var(--accent); border-radius: 2px; background: none; height: 24px; width: 24px; }
+        input[type="range"] { cursor: pointer; accent-color: var(--accent); vertical-align: middle; }
+        
+        #canvas-wrapper { 
+            flex-grow: 1; position: relative; background: var(--deep); 
+            background-image: radial-gradient(var(--dot) 1.5px, transparent 1.5px); 
+            background-size: 25px 25px; display: flex; justify-content: center; 
+            align-items: center; overflow: hidden; padding: 20px; box-sizing: border-box;
+        }
+
+        #aspect-ratio-forcer { position: relative; aspect-ratio: 16 / 9; max-width: 100%; max-height: 100%; display: flex; }
+        
+        canvas { 
+            width: 100%; height: 100%; display: block; background: #080a0d; 
+            border: 4px solid var(--accent); border-radius: 6px; 
+            box-shadow: 0 0 40px rgba(0,0,0,0.9), 0 0 0 10px color-mix(in srgb, var(--accent) 40%, transparent); 
+            cursor: crosshair; box-sizing: border-box;
+        }
+        
+        .hud-panel { position: absolute; background: color-mix(in srgb, var(--bg) 90%, transparent); border: 1px solid var(--accent); pointer-events: none; box-shadow: 2px 2px 10px rgba(0,0,0,0.8); text-transform: uppercase; letter-spacing: 1px; z-index: 5; }
+        .controls-hint { bottom: 20px; left: 20px; padding: 10px 15px; font-size: 0.75em; border-left: 4px solid var(--accent); line-height: 1.5; max-width: 250px; }
+        .legend-box { top: 20px; right: 20px; padding: 12px; font-size: 0.75em; border-top: 4px solid var(--accent); min-width: 160px; }
+        .legend-box hr { border: none; border-bottom: 1px solid var(--accent); margin: 6px 0; }
+        .legend-item { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
+        .legend-dot { font-size: 1.4em; line-height: 0.5; text-shadow: 0 0 5px currentColor; }
+        .legend-box { pointer-events: auto; max-height: 70%; overflow-y: auto; }
+        .legend-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+        .legend-box button { padding: 2px 6px; font-size: 0.95em; }
+        .legend-box input[type="text"] { font-size: 1em; padding: 2px 4px; width: 150px; }
+        .legend-box input[type="color"] { width: 20px; height: 20px; flex-shrink: 0; }
+        
+        @keyframes pulseRec { 0% { background-color: var(--btn); color: #ff4444; border-color: #ff4444; } 50% { background-color: #ff4444; color: #fff; border-color: #fff; } 100% { background-color: var(--btn); color: #ff4444; border-color: #ff4444; } }
+        .recording-active { animation: pulseRec 1.5s infinite; }
+    </style>
+</head>
+<body>
+
+<input type="file" id="cameraInput" accept="image/*" style="display:none;">
+
+<div id="toolbar">
+    <div class="toolbar-row">
+        <strong class="title">TACPLANR</strong>
+        <div class="tool-group" style="background:var(--bg);">
+            <span id="opNameDisplay" onclick="renameOp()" style="color:var(--accent); font-weight:bold; cursor:pointer; padding: 0 8px;" title="Click to rename operation">OP: UNNAMED</span>
+        </div>
+        <div class="separator"></div>
+        <div class="tool-group" style="background:var(--bg);">
+            <button onclick="prevPhase()" style="border:none; background:none; color:var(--accent);">[<]</button>
+            <span id="phaseDisplay" onclick="renamePhase()" style="color:var(--accent); font-weight:bold; min-width:80px; text-align:center; cursor:pointer;" title="Click to rename phase">PHASE 1</span>
+            <button onclick="nextPhase()" style="border:none; background:none; color:var(--accent);">[>]</button>
+            <button onclick="addPhase()" style="color:#ffcc00; border:none; background:none; padding:0 5px;" title="Duplicate to next phase">[+ COPY]</button>
+            <button onclick="deletePhase()" style="color:#ff1a1a; border:none; background:none; padding:0 5px;" title="Delete current phase">[- DEL]</button>
+        </div>
+        <div class="separator"></div>
+        <button id="btnMove" class="active-mode" onclick="setMode('move')">MOVE</button>
+        <button id="btnResize" onclick="setMode('resize')">RESIZE</button>
+        <button id="btnRecolor" onclick="setMode('recolor')">RECOLOR</button>
+        <button id="btnEditText" onclick="setMode('edittext')">EDIT TXT</button>
+        <div class="separator"></div>
+        <button id="btnDraw" onclick="setMode('draw')">DRAW</button>
+        <button id="btnLine" onclick="setMode('line')">PATH</button>
+        <button id="btnZone" onclick="setMode('zone')">ZONE</button>
+        <button id="btnPing" onclick="setMode('ping')" style="color: #00e64d;">PING</button>
+        <button id="btnKia" onclick="setMode('kia')" style="color: #ff1a1a;">KIA</button>
+        
+        <div class="sys-group">
+            <label style="font-size:0.75em; display:flex; align-items:center; gap:4px; cursor:pointer;" title="Theme color (double-click THEME to reset)"><span ondblclick="setTheme('#6DA4CF')">THEME</span> <input type="color" id="themePicker" value="#6DA4CF" oninput="setTheme(this.value)"></label>
+            <button id="btnGrid" onclick="toggleGrid()">GRID: OFF</button>
+            <button onclick="zoomBy(1/1.5)" title="Zoom out (mouse wheel)">−</button>
+            <button id="btnZoom" onclick="resetView()" title="Reset to fit. Pan: middle-drag or Space+drag">100%</button>
+            <button onclick="zoomBy(1.5)" title="Zoom in (mouse wheel)">+</button>
+            <label style="font-size:0.75em; display:flex; align-items:center; gap:4px; cursor:pointer;" title="Remove zoom and pan limits"><input type="checkbox" id="freeZoomCheck" onchange="clampView(); this.blur();"> FREE ZOOM</label>
+            <label class="file-label">MAP <input type="file" id="bgInput" accept="image/*"></label>
+            <div class="separator" style="margin:0;"></div>
+            <button onclick="exportImage()" style="color: #00e64d;" title="Save Image">[ IMG ]</button>
+            <button id="btnPlay" onclick="togglePlayback()" style="color: #00e64d;" title="Animate Units along Paths">▶ PLAY</button>
+            <button id="btnStop" onclick="stopPlayback()" style="color: #ff4444; display: none;" title="Stop & Reset Animation">⏹ STOP</button>
+            <select id="recRes" title="Recording resolution"><option value="1080">1080P</option><option value="720">720P</option><option value="480">480P</option></select>
+            <select id="recFps" title="Frames per second"><option>24</option><option selected>30</option><option>60</option></select>
+            <select id="recQuality" title="Recording quality"><option value="standard">STANDARD</option><option value="high" selected>HIGH</option><option value="lossless">LOSSLESS (PNG)</option></select>
+            <button id="btnRecord" onclick="toggleRecording()" style="color: #ff4444;" title="Record Cinematic Video">[ REC ANIM ]</button>
+            <button onclick="undo()" style="color: #ffcc00;" title="Undo Last Action (Ctrl+Z)">[ UNDO ]</button>
+            <button onclick="exportData()" style="color: #00a2ff;" title="Save JSON">[ SAVE ]</button>
+            <label class="file-label" style="color: #ffcc00;" title="Load JSON">LOAD <input type="file" id="dataInput" accept=".json"></label>
+            <button onclick="clearCanvas()" style="color:#ff4444;" title="Hard Reset Interface">WIPE</button>
+        </div>
+    </div>
+
+    <div class="toolbar-row">
+        <div class="tool-group">
+            <span style="font-size:0.8em; color:var(--accent);">PROPERTIES:</span>
+            <select id="colorSelect" title="Quick Color Preset">
+                <option value="#0066ff">Blue</option>
+                <option value="#ff1a1a">Red</option>
+                <option value="#00e64d">Green</option>
+                <option value="#ffcc00">Yellow</option>
+                <option value="#ffffff">White</option>
+            </select>
+            <input type="color" id="customColorPicker" value="#0066ff" title="Custom Entity Color" style="height: 28px; width: 32px; padding: 0; border: 1px solid var(--accent); background: none; cursor: pointer;">
+            <div class="separator" style="margin: 0 2px;"></div>
+            
+            <select id="unitShapeSelect" title="Unit Shape">
+                <option value="circle">● SHINY</option>
+                <option value="triangle">▲ INFANTRY</option>
+                <option value="square">■ ARMORED</option>
+                <option value="star">★ SPECIALIST</option>
+                <option value="plane">✈ AIR SUPPORT</option>
+                <option value="tank">▤ TANK</option>
+                <option value="atte">◖ AT-TE</option>
+            </select>
+            <label style="font-size:0.75em; display:flex; align-items:center; gap:4px; cursor:pointer;">
+                <input type="checkbox" id="boldCheck"> BOLD
+            </label>
+        </div>
+        <div class="separator"></div>
+        <div class="tool-group">
+            <span style="font-size:0.8em; color:var(--accent);">GRID OPTIONS:</span>
+            <input type="color" id="gridColorPicker" value="#6DA4CF" title="Grid Color">
+            <div class="separator" style="margin: 0 2px;"></div>
+            <label style="font-size:0.75em; display:flex; align-items:center; gap:2px; cursor:pointer;">
+                <input type="checkbox" id="mgrsCheck"> MGRS-Style
+            </label>
+            <input type="text" id="mgrsPrefix" placeholder="Prefix (e.g. 16U EV)" style="font-size:0.8em; width:130px; padding: 3px 5px; background:var(--btn); color:var(--text); border:1px solid var(--accent);">
+            <div class="separator" style="margin: 0 2px;"></div>
+            <span style="font-size:0.8em; color:var(--accent);">Snap Size:</span>
+            <input type="range" id="cellSizeSlider" min="0" max="7" step="1" value="4" style="width: 90px;" title="Scale Grid Density">
+        </div>
+        <div class="separator"></div>
+        <div class="tool-group">
+            <span style="font-size:0.8em; color:var(--accent);">DEPLOY:</span>
+            <button onclick="addUnit('gar')" style="color: #0066ff;">BLUFOR</button>
+            <button onclick="addUnit('enemy')" style="color: #ff1a1a;">OPFOR</button>
+            <button onclick="addUnit('ally')" style="color: #00e64d;">ALLY</button>
+            <button onclick="addUnit('objective')" style="color: #ffcc00;">TGT</button>
+        </div>
+        <div class="separator"></div>
+        <div class="tool-group">
+            <button onclick="addText()">+ TEXT</button>
+            <label style="font-size:0.75em; display:flex; align-items:center; gap:2px; cursor:pointer;">
+                <input type="checkbox" id="boxTextCheck" checked> BOXED
+            </label>
+            <button id="btnCamera" onclick="setMode('camera')" style="margin-left:5px; color:#ffcc00;">+ CAMERA VIEW</button>
+        </div>
+
+        <div class="tool-group">
+            <span style="font-size:0.8em; color:var(--accent);">ICON SIZE:</span>
+            <input type="range" id="iconSizeSlider" min="0.4" max="3" step="0.1" value="1" style="width: 90px;" title="Resize all icons (double-click to reset)">
+            <span id="iconSizeLabel" style="font-size:0.75em; min-width:36px;">100%</span>
+        </div>
+
+        <div class="tool-group" id="lineTools" style="display:none; margin-left:10px;">
+            <select id="lineShape">
+                <option value="single">/ SINGLE</option>
+                <option value="multi">/\ STENCIL</option>
+            </select>
+            <label style="font-size:0.75em; display:flex; align-items:center; gap:2px; cursor:pointer; color:#ff1a1a;">
+                <input type="checkbox" id="pathInvisibleCheck"> INVISIBLE
+            </label>
+        </div>
+        <div class="tool-group" id="zoneTools" style="display:none; margin-left:10px;">
+            <select id="zoneShape">
+                <option value="circle">O CIRCLE</option>
+                <option value="rect">[] RECT</option>
+                <option value="polygon">⬠ STENCIL</option>
+            </select>
+            <label style="font-size:0.75em; display:flex; align-items:center; gap:2px; cursor:pointer;">
+                <input type="checkbox" id="zoneStripedCheck" checked> STRIPED
+            </label>
+        </div>
+    </div>
+</div>
+
+<div id="canvas-wrapper">
+    <div id="aspect-ratio-forcer">
+        <canvas id="battlefield"></canvas>
+    </div>
+    
+    <div class="hud-panel controls-hint" id="hintBox">
+        <b style="color:var(--accent);">OP-MODE: MOVE</b><br>> DRAG ENTITIES TO REPOSITION<br>> RIGHT-CLICK TO ADD/EDIT INTEL<br>> DBL-CLICK TO DELETE<br>> <span style="color:#ffcc00;">PRESS 'L' FOR SECURE LOCKDOWN</span>
+    </div>
+    <div class="hud-panel legend-box" id="legendBox"></div>
+</div>
+
+<script>
+    // --- CORE INITIALIZATION ---
+    const canvas = document.getElementById('battlefield');
+    const ctx = canvas.getContext('2d');
+    canvas.width = 1920; 
+    canvas.height = 1080;
+    
+    // --- GLOBAL STATE ---
+    let operationName = "OPERATION: UNNAMED";
+    let phases = [{ name: "PHASE 1", units: [], lines: [], texts: [], zones: [], drawings: [], cameras: [] }]; 
+    let currentPhaseIdx = 0;
+    let mode = 'move'; let backgroundImage = null; let showGrid = false;
+    let gridLabelStyle = 'std'; 
+    let gridPrefix = ""; 
+    
+    // Grid divisions perfectly tailored to split the map cleanly
+    const gridDivisions = [8, 12, 16, 20, 24, 32, 40, 48];
+    let currentCellSizeIdx = 4; // Defaults to 24 divisions
+
+    // Interaction & Tool State
+    let isDragging = false; let dragTarget = null; 
+    let currentLine = null; let currentMultiLine = null; let currentZone = null; let currentPolygon = null; let currentDrawing = null; 
+    let activePings = []; let currentHoverTarget = null; 
+    let mouseX = -100; let mouseY = -100; let lastMouseX = 0; let lastMouseY = 0;
+    let startScale = 1.0; let startMouseX = 0; let pendingCamX = 0; let pendingCamY = 0;
+
+    // Media & Playback State
+    let mediaRecorder = null; let recordedChunks = []; let isRecording = false;
+    let isRecordingIntro = false; let recIntroStartTime = null; 
+    let isSecureLocked = false; 
+    let transitionState = 0; let transitionStartTime = null; let transitionAlpha = 0;
+    let transOldIdx = 0; let transNewIdx = 0; let transitionText = ""; let transitionCallback = null;
+    let saveMessageAlpha = 0; 
+    
+    // Advanced Playback Controls
+    let isPlaying = false; let isPaused = false; 
+    let playStartTime = 0; let pauseStartTime = 0; let totalPausedTime = 0;
+    let playFinishedTime = null; const PLAY_DURATION = 4000;
+    let activeAnimations = new Map(); 
+    let historyStack = [];
+
+    // --- THEME ---
+    let themeColor, themeBase, themeLine;
+    function setTheme(hex) {
+        const mix = (amount, base) => '#' + [1, 3, 5].map(i => Math.round(parseInt(hex.slice(i, i + 2), 16) * amount + base * (1 - amount)).toString(16).padStart(2, '0')).join('');
+        themeColor = hex; themeBase = mix(0.03, 9); themeLine = mix(0.14, 18);
+        document.documentElement.style.setProperty('--accent', hex);
+        document.getElementById('themePicker').value = hex;
+        try { localStorage.setItem('p5_theme', hex); } catch (e) {}
+    }
+    let savedTheme = null; try { savedTheme = localStorage.getItem('p5_theme'); } catch (e) {}
+    setTheme(/^#[0-9a-f]{6}$/i.test(savedTheme) ? savedTheme : '#6DA4CF');
+    // --- ZOOM & PAN ---
+    const view = { x: 0, y: 0, z: 1 };
+    const freeZoom = () => document.getElementById('freeZoomCheck').checked;
+    // free zoom keeps only a wide safety range so the maths never breaks
+    const limitZoom = z => freeZoom() ? Math.min(256, Math.max(0.05, z)) : Math.min(16, Math.max(1, z));
+    let panLast = null; let spaceHeld = false;
+    function clampView() {
+        view.z = limitZoom(view.z);
+        if (!freeZoom()) {
+            view.x = Math.min(canvas.width - canvas.width / view.z, Math.max(0, view.x));
+            view.y = Math.min(canvas.height - canvas.height / view.z, Math.max(0, view.y));
+        }
+        document.getElementById('btnZoom').innerText = Math.round(view.z * 100) + '%';
+    }
+    function screenPos(e) {
+        const r = canvas.getBoundingClientRect();
+        return { x: (e.clientX - r.left) * canvas.width / r.width, y: (e.clientY - r.top) * canvas.height / r.height };
+    }
+    function zoomBy(factor, at = { x: canvas.width / 2, y: canvas.height / 2 }) {
+        const wx = at.x / view.z + view.x, wy = at.y / view.z + view.y;
+        view.z = limitZoom(view.z * factor);
+        view.x = wx - at.x / view.z; view.y = wy - at.y / view.z; clampView();
+    }
+    function resetView() { view.x = 0; view.y = 0; view.z = 1; clampView(); }
+    canvas.addEventListener('wheel', e => { e.preventDefault(); if (!isSecureLocked) zoomBy(e.deltaY < 0 ? 1.15 : 1 / 1.15, screenPos(e)); }, { passive: false });
+    window.addEventListener('keydown', e => { if (e.code === 'Space' && !e.target.matches('input[type="text"]')) { e.preventDefault(); spaceHeld = true; } });
+    window.addEventListener('keyup', e => { if (e.code === 'Space') spaceHeld = false; });
+    window.addEventListener('blur', () => { spaceHeld = false; panLast = null; });
+
+    // --- LARGE MAP STORAGE (IndexedDB holds the original file) ---
+    let mapBlob = null; let mapPreview = null; let mapRequest = 0;
+    function mapStore(mode, action) {
+        return new Promise((resolve, reject) => {
+            const open = indexedDB.open('p5_planner', 1);
+            open.onupgradeneeded = () => open.result.createObjectStore('maps');
+            open.onerror = () => reject(open.error);
+            open.onsuccess = () => {
+                const db = open.result; const tx = db.transaction('maps', mode); const req = action(tx.objectStore('maps'));
+                tx.oncomplete = () => { db.close(); resolve(req.result); };
+                tx.onabort = () => { db.close(); reject(tx.error); };
+            };
+        });
+    }
+    function setMap(blob, persist = true) {
+        const request = ++mapRequest;
+        if (persist) mapStore('readwrite', st => blob ? st.put(blob, 'current') : st.delete('current')).catch(() => alert("SYS WARNING: Map could not be stored for auto-restore. Use SAVE to keep it."));
+        if (!blob) { mapBlob = null; backgroundImage = null; mapPreview = null; return; }
+        const url = URL.createObjectURL(blob); const img = new Image();
+        img.onload = () => {
+            if (request !== mapRequest) return;
+            if (backgroundImage) URL.revokeObjectURL(backgroundImage.src);
+            const k = Math.min(1, 4096 / Math.max(img.width, img.height));
+            mapPreview = document.createElement('canvas'); mapPreview.width = Math.round(img.width * k); mapPreview.height = Math.round(img.height * k);
+            mapPreview.getContext('2d').drawImage(img, 0, 0, mapPreview.width, mapPreview.height);
+            mapBlob = blob; backgroundImage = img; resetView();
+        };
+        img.onerror = () => { if (request === mapRequest) alert("SYS WARNING: This browser could not decode the map image. It may be too large for this device."); };
+        img.src = url;
+    }
+    // Draws only the visible part; uses the full original once the preview would look soft
+    function drawMap(x, y, w, h) {
+        const src = (w * view.z > mapPreview.width) ? backgroundImage : mapPreview;
+        const x0 = Math.max(x, view.x), y0 = Math.max(y, view.y);
+        const x1 = Math.min(x + w, view.x + canvas.width / view.z), y1 = Math.min(y + h, view.y + canvas.height / view.z);
+        if (x1 <= x0 || y1 <= y0) return;
+        const kx = src.width / w, ky = src.height / h;
+        ctx.imageSmoothingQuality = 'high';
+        ctx.drawImage(src, (x0 - x) * kx, (y0 - y) * ky, (x1 - x0) * kx, (y1 - y0) * ky, x0, y0, x1 - x0, y1 - y0);
+    }
+
+    // --- UNIVERSAL ICON SIZE ---
+    let iconScale = 1.0;
+    function setIconScale(v) {
+        iconScale = Math.min(3, Math.max(0.4, parseFloat(v) || 1));
+        document.getElementById('iconSizeSlider').value = iconScale;
+        document.getElementById('iconSizeLabel').innerText = Math.round(iconScale * 100) + '%';
+    }
+    const iconSlider = document.getElementById('iconSizeSlider');
+    iconSlider.addEventListener('input', e => setIconScale(e.target.value));
+    iconSlider.addEventListener('change', () => triggerAutoSave());
+    iconSlider.addEventListener('dblclick', () => { setIconScale(1); triggerAutoSave(); });
+
+    // --- EDITABLE LEGEND ---
+    function defaultLegend() {
+        return { title: "TACTICAL LEGEND", items: [
+            { color: "#0066ff", label: "BLUFOR" }, { color: "#ff1a1a", label: "Hostile / OPFOR" },
+            { color: "#00e64d", label: "Allied Forces" }, { color: "#ffcc00", label: "Primary Target" },
+            { color: "#ffffff", label: "Neutral / Unknown" } ] };
+    }
+    let legend = defaultLegend(); let legendEditing = false;
+
+    function renderLegend() {
+        const box = document.getElementById('legendBox'); box.innerHTML = '';
+        const make = (tag, props = {}) => Object.assign(document.createElement(tag), props);
+        const field = (obj, key) => {
+            const input = make('input', { type: 'text', value: obj[key], maxLength: 40 });
+            input.oninput = () => { obj[key] = input.value; };
+            input.onchange = () => triggerAutoSave();
+            input.onkeydown = e => { if (e.key === 'Enter') input.blur(); };
+            return input;
+        };
+        const button = (text, title, action) => make('button', { textContent: text, title: title, onclick: action });
+
+        const head = make('div', { className: 'legend-head' });
+        head.append(
+            legendEditing ? field(legend, 'title') : make('strong', { textContent: legend.title, style: 'color:var(--accent)' }),
+            button(legendEditing ? 'DONE' : 'EDIT', 'Edit legend', () => { legendEditing = !legendEditing; renderLegend(); triggerAutoSave(); })
+        );
+        box.append(head, make('hr'));
+
+        legend.items.forEach((item, i) => {
+            const row = make('div', { className: 'legend-item' });
+            if (legendEditing) {
+                const color = make('input', { type: 'color', value: item.color });
+                color.oninput = () => { item.color = color.value; };
+                color.onchange = () => triggerAutoSave();
+                row.append(color, field(item, 'label'), button('×', 'Remove entry', () => { legend.items.splice(i, 1); renderLegend(); triggerAutoSave(); }));
+            } else {
+                row.append(make('span', { className: 'legend-dot', textContent: '●', style: 'color:' + item.color }), make('span', { textContent: item.label }));
+            }
+            box.append(row);
+        });
+
+        if (legendEditing) box.append(button('+ ADD ENTRY', 'Add entry', () => {
+            legend.items.push({ color: document.getElementById('customColorPicker').value, label: 'New entry' }); renderLegend(); triggerAutoSave();
+        }));
+    }
+    renderLegend();
+
+    // --- HISTORY / UNDO LOGIC (Upgraded) ---
+    function saveHistory() {
+        historyStack.push(JSON.stringify({ phases: phases, idx: currentPhaseIdx }));
+        if (historyStack.length > 30) historyStack.shift(); 
+    }
+
+    function undo() {
+        if (transitionState > 0 || isPlaying || isRecordingIntro || historyStack.length <= 1) return;
+        resetInteractions(); 
+        historyStack.pop(); // Remove the current state
+        let restored = JSON.parse(historyStack[historyStack.length - 1]); 
+        phases = restored.phases;
+        currentPhaseIdx = restored.idx;
+        syncPhasePointers();
+        triggerAutoSave();
+    }
+
+    // --- AUTO SAVE LOGIC ---
+    function triggerAutoSave() {
+        try {
+            const projectData = { iconScale: iconScale, legend: legend, opName: operationName, phases: phases, bgImg: backgroundImage ? backgroundImage.src : null, showGrid: showGrid, gridColor: document.getElementById('gridColorPicker').value, gridSizeIdx: currentCellSizeIdx, gridLabelStyle: gridLabelStyle, gridPrefix: gridPrefix };
+            delete projectData.bgImg;
+            const clean = (k, v) => k === 'imgObj' ? undefined : v;
+            let dataString = JSON.stringify(projectData, clean);
+            if (dataString.length > 4500000) dataString = JSON.stringify(projectData, (k, v) => (k === 'imgData' || k === 'imgObj') ? undefined : v);
+            
+            localStorage.setItem('501st_tactical_autosave', dataString);
+            saveMessageAlpha = 1.0; 
+        } catch(e) { console.warn("Auto-save failed. Storage quota exceeded.", e); }
+    }
+    setInterval(triggerAutoSave, 30000); 
+
+    // Auto-Load on start
+    window.addEventListener('DOMContentLoaded', () => {
+        saveHistory(); 
+        const saved = localStorage.getItem('501st_tactical_autosave');
+        if(saved) {
+            try { loadProjectData(JSON.parse(saved), true); console.log("Restored tactical data from auto-save."); } 
+            catch(e) { console.warn("Failed to load auto-save."); }
+        }
+    });
+
+    function loadProjectData(data, restoring = false) {
+        setIconScale(data.iconScale || 1);
+        legend = (data.legend && Array.isArray(data.legend.items)) ? data.legend : defaultLegend(); legend.items.forEach(i => { if (i.label === 'GAR') i.label = 'BLUFOR'; }); legendEditing = false; renderLegend();
+        if (data.opName) { operationName = data.opName; document.getElementById('opNameDisplay').innerText = operationName; }
+        if (data.phases) { phases = data.phases; } else { phases = [{ name: "PHASE 1", units: data.units || [], lines: data.lines || [], texts: data.texts || [], zones: data.zones || [], drawings: [], cameras: [] }]; }
+        phases.forEach(p => { if(!p.drawings) p.drawings = []; if(!p.cameras) p.cameras = []; });
+        currentPhaseIdx = 0; syncPhasePointers(); showGrid = data.showGrid || false;
+        if (data.gridColor) document.getElementById('gridColorPicker').value = data.gridColor;
+        if (data.gridSizeIdx !== undefined) { currentCellSizeIdx = data.gridSizeIdx; document.getElementById('cellSizeSlider').value = currentCellSizeIdx; }
+        if (data.gridLabelStyle) { gridLabelStyle = data.gridLabelStyle; document.getElementById('mgrsCheck').checked = (gridLabelStyle === 'mgrs'); }
+        if (data.gridPrefix) { gridPrefix = data.gridPrefix; document.getElementById('mgrsPrefix').value = gridPrefix; }
+
+        const btn = document.getElementById('btnGrid'); 
+        if (showGrid) { btn.innerText = 'GRID: ON'; btn.classList.add('active-mode'); } 
+        else { btn.innerText = 'GRID: OFF'; btn.classList.remove('active-mode'); }
+        
+        resetView();
+        if (data.bgImg) fetch(data.bgImg).then(r => r.blob()).then(b => setMap(b)).catch(() => alert("SYS WARNING: Saved map could not be read."));
+        else if (restoring) mapStore('readonly', st => st.get('current')).then(b => { if (b && !mapBlob) setMap(b, false); }).catch(() => {});
+        else setMap(null);
+        
+        if (isPlaying) stopPlayback();
+        historyStack = []; saveHistory(); runTransition("DATA LOADED", () => {});
+    }
+
+    // --- EVENT LISTENERS ---
+    document.getElementById('colorSelect').addEventListener('change', function(e) { document.getElementById('customColorPicker').value = e.target.value; });
+    document.getElementById('cellSizeSlider').addEventListener('input', function(e) { currentCellSizeIdx = parseInt(e.target.value); drawBaseMap(); });
+    document.getElementById('mgrsCheck').addEventListener('change', function(e) { gridLabelStyle = e.target.checked ? 'mgrs' : 'std'; drawBaseMap(); });
+    document.getElementById('mgrsPrefix').addEventListener('input', function(e) { gridPrefix = e.target.value; drawBaseMap(); });
+
+    // --- MATH & HELPERS ---
+    const rgbaCache = {};
+    function hexToRgba(hex, alpha) {
+        const key = hex + alpha; if (rgbaCache[key]) return rgbaCache[key];
+        if(!/^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$/.test(hex)) return `rgba(255,255,255,${alpha})`;
+        let r = parseInt(hex.slice(1, 3), 16), g = parseInt(hex.slice(3, 5), 16), b = parseInt(hex.slice(5, 7), 16); 
+        const val = `rgba(${r}, ${g}, ${b}, ${alpha})`; rgbaCache[key] = val; return val;
+    }
+    function distToSegmentSquared(p, v, w) {
+      let l2 = Math.pow(v.x - w.x, 2) + Math.pow(v.y - w.y, 2); 
+      if (l2 === 0) return Math.pow(p.x - v.x, 2) + Math.pow(p.y - v.y, 2);
+      let t = ((p.x - v.x) * (w.x - v.x) + (p.y - v.y) * (w.y - v.y)) / l2;
+      t = Math.max(0, Math.min(1, t)); 
+      return Math.pow(p.x - (v.x + t * (w.x - v.x)), 2) + Math.pow(p.y - (v.y + t * (w.y - v.y)), 2);
+    }
+    function getMousePos(e) { const p = screenPos(e); return { x: p.x / view.z + view.x, y: p.y / view.z + view.y }; }
+    function getModifiers() { return { bold: document.getElementById('boldCheck').checked, color: document.getElementById('customColorPicker').value, shape: document.getElementById('unitShapeSelect').value }; }
+    function getColLabel(index) { let label = ''; let curr = index; while (curr >= 0) { label = String.fromCharCode(65 + (curr % 26)) + label; curr = Math.floor(curr / 26) - 1; } return label; }
+
+    // --- HIT DETECTION ---
+    function getHoveredObject(mx, my) { 
+        const phase = phases[currentPhaseIdx];
+        const hitText = [...(phase.texts || [])].reverse().find(t => {
+            const sc = t.scale || 1.0; const fontSize = Math.floor(16 * sc); ctx.font = `${t.bold ? "bold" : "normal"} ${fontSize}px 'Courier New', Courier, monospace`;
+            const w = ctx.measureText(t.text).width; const boxPadding = 8 * sc; const boxH = fontSize * 1.5;
+            return mx > t.x - w/2 - boxPadding && mx < t.x + w/2 + boxPadding && my > t.y - boxH + (fontSize*0.25) && my < t.y + (fontSize*0.5);
+        }); if (hitText) return hitText;
+
+        const hitCam = [...(phase.cameras || [])].reverse().find(c => Math.hypot(mx - c.x, my - c.y) <= 20 * iconScale); if (hitCam) return hitCam;
+        const hitUnit = [...(phase.units || [])].reverse().find(u => Math.hypot(mx - u.x, my - u.y) <= (16 * (u.scale || 1.0) * iconScale) + 10); if (hitUnit) return hitUnit;
+
+        const hitLine = [...(phase.lines || [])].reverse().find(l => {
+            const sc = l.scale || 1.0;
+            if (l.shape === 'multi') { for(let i=0; i<l.points.length-1; i++) { if (distToSegmentSquared({x: mx, y: my}, l.points[i], l.points[i+1]) < Math.pow(15 * sc, 2)) return true; } } 
+            else { if (distToSegmentSquared({x: mx, y: my}, {x: l.x1, y: l.y1}, {x: l.x2, y: l.y2}) < Math.pow(15 * sc, 2)) return true; }
+        }); if (hitLine) return hitLine;
+
+        const hitDraw = [...(phase.drawings || [])].reverse().find(d => { for(let i=0; i<d.points.length-1; i++) { if(distToSegmentSquared({x: mx, y: my}, d.points[i], d.points[i+1]) < 100) return true; } }); if (hitDraw) return hitDraw;
+
+        const hitZone = [...(phase.zones || [])].reverse().find(z => {
+            const sc = z.scale || 1.0;
+            if (z.shape === 'circle') return Math.hypot(mx - z.x, my - z.y) <= z.r * sc;
+            else if (z.shape === 'rect') return mx >= Math.min(z.x, z.x + z.w * sc) && mx <= Math.max(z.x, z.x + z.w * sc) && my >= Math.min(z.y, z.y + z.h * sc) && my <= Math.max(z.y, z.y + z.h * sc);
+            else if (z.shape === 'polygon') {
+                let p = new Path2D(); p.moveTo(z.x + z.points[0].x * sc, z.y + z.points[0].y * sc); for(let i=1; i<z.points.length; i++) p.lineTo(z.x + z.points[i].x * sc, z.y + z.points[i].y * sc); p.closePath(); ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); const inside = ctx.isPointInPath(p, mx, my); ctx.restore(); return inside;
+            }
+        }); return hitZone || null;
+    }
+
+    // --- PHASE & STATE CONTROL ---
+    function renameOp() { if (transitionState > 0 || isPlaying || isRecordingIntro) return; const newName = prompt("ENTER SECURE OPERATION DESIGNATION:", operationName); if (newName && newName.trim() !== "") { operationName = newName.trim().toUpperCase(); document.getElementById('opNameDisplay').innerText = operationName; triggerAutoSave(); } }
+    function syncPhasePointers() { document.getElementById('phaseDisplay').innerText = phases[currentPhaseIdx].name || `PHASE ${currentPhaseIdx + 1}`; }
+    function renamePhase() { if (transitionState > 0 || isPlaying || isRecordingIntro) return; const newName = prompt("ENTER SECURE PHASE DESIGNATION:", phases[currentPhaseIdx].name); if (newName && newName.trim() !== "") { phases[currentPhaseIdx].name = newName.trim().toUpperCase(); syncPhasePointers(); saveHistory(); triggerAutoSave(); } }
+    function resetInteractions() { dragTarget = null; currentPolygon = null; currentLine = null; currentMultiLine = null; currentZone = null; currentDrawing = null; isDragging = false; currentHoverTarget = null; }
+
+    function triggerSmoothTransition(newIdx) { 
+        if (transitionState > 0 || isRecordingIntro) return; 
+        if (isPlaying) stopPlayback(); transOldIdx = currentPhaseIdx; transNewIdx = newIdx; transitionText = phases[newIdx].name || `PHASE ${newIdx + 1}`; transitionState = 1; transitionStartTime = null; resetInteractions(); 
+    }
+    
+    function addPhase() {
+        if (transitionState > 0 || isRecordingIntro) return; 
+        const current = phases[currentPhaseIdx]; let newUnits = JSON.parse(JSON.stringify(current.units || []));
+        if (isPlaying) { newUnits.forEach((u, i) => { const origUnit = current.units[i]; if (activeAnimations.has(origUnit)) { const anim = activeAnimations.get(origUnit); u.x = anim.pos.x; u.y = anim.pos.y; u.angle = anim.angle; } }); }
+        phases.push({ name: `PHASE ${phases.length + 1}`, units: newUnits, lines: JSON.parse(JSON.stringify(current.lines || [])), texts: JSON.parse(JSON.stringify(current.texts || [])), zones: JSON.parse(JSON.stringify(current.zones || [])), drawings: JSON.parse(JSON.stringify(current.drawings || [])), cameras: [] });
+        triggerSmoothTransition(phases.length - 1); saveHistory(); triggerAutoSave();
+    }
+
+    function deletePhase() { 
+        if (transitionState > 0 || isPlaying || isRecordingIntro) return; 
+        if (phases.length <= 1) { alert("SYS WARNING: Cannot delete the final phase. Use WIPE to reset entire operation."); return; }
+        if (confirm(`AUTHORIZATION REQUIRED: DELETE ${phases[currentPhaseIdx].name}?`)) { 
+            phases.splice(currentPhaseIdx, 1); 
+            if (currentPhaseIdx >= phases.length) currentPhaseIdx = phases.length - 1; 
+            syncPhasePointers(); saveHistory(); triggerAutoSave(); 
+        } 
+    }
+
+    function nextPhase() { if (transitionState === 0 && !isPlaying && !isRecordingIntro && currentPhaseIdx < phases.length - 1) triggerSmoothTransition(currentPhaseIdx + 1); }
+    function prevPhase() { if (transitionState === 0 && !isPlaying && !isRecordingIntro && currentPhaseIdx > 0) triggerSmoothTransition(currentPhaseIdx - 1); }
+
+    window.addEventListener('keydown', (e) => {
+        if (e.target.matches('input[type="text"]')) return;
+        if (e.ctrlKey && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); }
+        if (e.key.toLowerCase() === 'l' && transitionState === 0 && !isRecordingIntro) {
+            isSecureLocked = !isSecureLocked; document.getElementById('legendBox').style.display = isSecureLocked ? 'none' : 'block';
+            if (isSecureLocked) resetInteractions();
+        }
+    });
+
+    // --- ANIMATION CONTROLS ---
+    function togglePlayback() {
+        if (isSecureLocked || transitionState > 0 || isRecordingIntro) return;
+        const btnPlay = document.getElementById('btnPlay'); const btnStop = document.getElementById('btnStop');
+        if (!isPlaying) {
+            activeAnimations.clear();
+            (phases[currentPhaseIdx].units || []).forEach(u => {
+                if(u.isKIA) return; 
+                let targetLine = null;
+                for (let l of (phases[currentPhaseIdx].lines || [])) {
+                    let pts = l.shape === 'multi' ? l.points : [{x: l.x1, y: l.y1}, {x: l.x2, y: l.y2}];
+                    if(pts.length < 2) continue;
+                    if (Math.hypot(u.x - pts[0].x, u.y - pts[0].y) < 30) { targetLine = pts; break; }
+                    if (Math.hypot(u.x - pts[pts.length-1].x, u.y - pts[pts.length-1].y) < 30) { targetLine = [...pts].reverse(); break; }
+                }
+                if (targetLine) {
+                    let lengths = []; let total = 0;
+                    for(let i=0; i<targetLine.length-1; i++) { let d = Math.hypot(targetLine[i+1].x - targetLine[i].x, targetLine[i+1].y - targetLine[i].y); lengths.push(d); total += d; }
+                    let initAngle = Math.atan2(targetLine[1].y - targetLine[0].y, targetLine[1].x - targetLine[0].x) + Math.PI/2;
+                    activeAnimations.set(u, { path: targetLine, lengths, total, pos: {x: u.x, y: u.y}, angle: initAngle });
+                }
+            });
+            isPlaying = true; isPaused = false; totalPausedTime = 0; playStartTime = clock(); playFinishedTime = null;
+            btnPlay.style.color = '#ffcc00'; btnPlay.innerText = '|| PAUSE'; btnStop.style.display = 'inline-flex';
+            setMode('move'); resetInteractions();
+        } else {
+            if (isPaused) { isPaused = false; totalPausedTime += (clock() - pauseStartTime); btnPlay.style.color = '#ffcc00'; btnPlay.innerText = '|| PAUSE'; } 
+            else { isPaused = true; pauseStartTime = clock(); btnPlay.style.color = '#00e64d'; btnPlay.innerText = '▶ RESUME'; }
+        }
+    }
+
+    function stopPlayback() {
+        isPlaying = false; isPaused = false; playFinishedTime = null; activeAnimations.clear();
+        document.getElementById('btnPlay').style.color = '#00e64d'; document.getElementById('btnPlay').innerText = '▶ PLAY'; document.getElementById('btnStop').style.display = 'none';
+    }
+
+    document.getElementById('cameraInput').addEventListener('change', e => {
+        const file = e.target.files[0]; if (!file) return; const reader = new FileReader();
+        reader.onload = event => { if(!phases[currentPhaseIdx].cameras) phases[currentPhaseIdx].cameras = []; phases[currentPhaseIdx].cameras.push({ x: pendingCamX, y: pendingCamY, color: getModifiers().color, imgData: event.target.result, description: "GROUND VIEW" }); saveHistory(); triggerAutoSave(); };
+        reader.readAsDataURL(file); e.target.value = ''; 
+    });
+
+    document.getElementById('bgInput').addEventListener('change', (e) => {
+        if (transitionState > 0 || isRecordingIntro) return; const file = e.target.files[0]; if (!file) return;
+        setMap(file); e.target.value = '';
+    });
+
+    document.getElementById('dataInput').addEventListener('change', e => {
+        const file = e.target.files[0]; if (!file) return; e.target.value = '';
+        if (transitionState > 0 || isRecordingIntro) return;
+        file.text().then(t => loadProjectData(JSON.parse(t))).then(() => triggerAutoSave()).catch(() => alert("SYS WARNING: Could not load this file."));
+    });
+
+    function exportImage() {
+        if (isSecureLocked || transitionState > 0 || isRecordingIntro) return; resetInteractions();
+        setTimeout(() => { try { let safeOp = operationName.replace(/[^a-z0-9]/gi, '_').toLowerCase(); const link = document.createElement('a'); link.download = `${safeOp}_${phases[currentPhaseIdx].name}.png`; link.href = canvas.toDataURL("image/png"); link.click(); } catch (e) { alert("SECURITY OVERRIDE: Cannot export image. Use Print Screen."); } }, 50);
+    }
+    
+    function exportData() {
+        if (transitionState > 0 || isRecordingIntro) return;
+        const isMGRS = document.getElementById('mgrsCheck').checked; const gPrefix = document.getElementById('mgrsPrefix').value;
+        const projectData = { iconScale: iconScale, legend: legend, opName: operationName, phases: phases, bgImg: backgroundImage ? backgroundImage.src : null, showGrid: showGrid, gridColor: document.getElementById('gridColorPicker').value, gridSizeIdx: currentCellSizeIdx, gridLabelStyle: (isMGRS ? 'mgrs' : 'std'), gridPrefix: gPrefix };
+        const save = mapUrl => {
+            const json = JSON.stringify(projectData, (k, v) => k === 'imgObj' ? undefined : v);
+            const parts = mapUrl ? [json.slice(0, -1), ',"bgImg":"', mapUrl, '"}'] : [json];
+            const url = URL.createObjectURL(new Blob(parts, { type: "application/json" })); const link = document.createElement('a'); let safeOp = operationName.replace(/[^a-z0-9]/gi, '_').toLowerCase(); link.download = `${safeOp}_data.json`; link.href = url; link.click(); setTimeout(() => URL.revokeObjectURL(url), 60000);
+        };
+        if (!mapBlob) return save(null);
+        const reader = new FileReader(); reader.onload = () => save(reader.result); reader.readAsDataURL(mapBlob);
+    }
+    
+    function clearCanvas() { 
+        if (transitionState > 0 || isRecordingIntro) return; 
+        if (confirm("AUTHORIZATION REQUIRED: WIPE ENTIRE MULTI-PHASE OP?")) { 
+            setIconScale(1); legend = defaultLegend(); legendEditing = false; renderLegend();
+            operationName = "OPERATION: UNNAMED"; document.getElementById('opNameDisplay').innerText = operationName;
+            phases = [{ name: "PHASE 1", units: [], lines: [], texts: [], zones: [], drawings: [], cameras: [] }]; 
+            currentPhaseIdx = 0; syncPhasePointers(); setMap(null); resetView(); document.getElementById('bgInput').value = '';
+            resetInteractions(); activePings = []; activeAnimations.clear(); stopPlayback(); 
+            historyStack = []; saveHistory(); localStorage.removeItem('501st_tactical_autosave'); triggerAutoSave(); 
+        } 
+    }
+
+    // --- RECORDING ---
+    let capture = null; // settings of the recording in progress
+    const clock = () => (capture && capture.lossless) ? capture.time : performance.now();
+
+    function saveFile(blob, name) {
+        const url = URL.createObjectURL(blob); const link = document.createElement('a'); link.href = url; link.download = name; link.click(); setTimeout(() => URL.revokeObjectURL(url), 60000);
+    }
+
+    function toggleRecording() {
+        if (isRecording) return stopRecording();
+        if (isSecureLocked || transitionState > 0) return;
+        const height = +document.getElementById('recRes').value, fps = +document.getElementById('recFps').value, quality = document.getElementById('recQuality').value;
+        let out = canvas;
+        if (height !== canvas.height) { out = document.createElement('canvas'); out.width = Math.round(height * 16 / 9 / 2) * 2; out.height = height; }
+        const job = { out, fps, lossless: quality === 'lossless', time: performance.now(), frames: [], bytes: 0, name: operationName.replace(/[^a-z0-9]/gi, '_').toLowerCase() };
+        if (!job.lossless) {
+            try {
+                const type = ['video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm', 'video/mp4'].find(t => MediaRecorder.isTypeSupported(t));
+                const bits = Math.round((quality === 'high' ? 40e6 : 8e6) * Math.pow(height / 1080, 2) * Math.max(1, fps / 30));
+                if (out !== canvas) out.getContext('2d').drawImage(canvas, 0, 0, out.width, out.height);
+                mediaRecorder = new MediaRecorder(out.captureStream(fps), { mimeType: type, videoBitsPerSecond: bits });
+                const chunks = [];
+                mediaRecorder.ondataavailable = e => { if (e.data.size > 0) chunks.push(e.data); };
+                mediaRecorder.onstop = () => saveFile(new Blob(chunks, { type }), `${job.name}_briefing.${type.includes('mp4') ? 'mp4' : 'webm'}`);
+                mediaRecorder.start(1000);
+            } catch (e) { alert("SYS WARNING: This browser cannot record video. Try LOSSLESS (PNG)."); return; }
+        }
+        resetInteractions(); capture = job; isRecording = true; isRecordingIntro = true; recIntroStartTime = null;
+        const btn = document.getElementById('btnRecord'); btn.classList.add('recording-active'); btn.innerText = '[ STOP REC ]';
+    }
+
+    function stopRecording() {
+        const job = capture; capture = null; isRecording = false; isRecordingIntro = false;
+        const btn = document.getElementById('btnRecord'); btn.classList.remove('recording-active'); btn.innerText = '[ REC ANIM ]';
+        if (!job.lossless) { mediaRecorder.stop(); return; }
+        // the frame clock ran slower than real time, so reset anything timed against it
+        stopPlayback(); transitionStartTime = null;
+        if (job.frames.length) saveFile(makeZip(job.frames), `${job.name}_${job.out.height}p_${job.fps}fps_frames.zip`);
+    }
+
+    // Called once per drawn frame in place of requestAnimationFrame
+    function nextFrame() {
+        const job = capture; const live = () => requestAnimationFrame(animate);
+        if (!job) return live();
+        if (job.out !== canvas) job.out.getContext('2d').drawImage(canvas, 0, 0, job.out.width, job.out.height);
+        if (!job.lossless) return live();
+        // Lossless: wait for each frame to be saved, then advance the clock by exactly one frame
+        job.out.toBlob(async blob => {
+            const data = blob && new Uint8Array(await blob.arrayBuffer());
+            if (capture !== job) return live();
+            if (data) { job.frames.push({ blob, size: data.length, crc: crc32(data) }); job.bytes += data.length; }
+            document.getElementById('btnRecord').innerText = `[ STOP · ${(job.frames.length / job.fps).toFixed(1)}S ]`;
+            if (!data || job.bytes > 1.5e9 || job.frames.length >= 65000) { stopRecording(); alert("SYS WARNING: Lossless recording stopped at its size limit. Saving what was captured."); return live(); }
+            job.time += 1000 / job.fps; requestAnimationFrame(() => animate(capture === job ? job.time : performance.now()));
+        }, 'image/png');
+    }
+
+    // Minimal uncompressed ZIP (PNG is already compressed)
+    const crcTable = Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xEDB88320 ^ (n >>> 1) : n >>> 1; return n >>> 0; });
+    function crc32(data) { let c = 0xFFFFFFFF; for (let i = 0; i < data.length; i++) c = crcTable[(c ^ data[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+    function makeZip(frames) {
+        const parts = [], central = []; let offset = 0, centralSize = 0;
+        const record = fields => { const d = new DataView(new ArrayBuffer(fields.reduce((n, f) => n + f[0], 0))); let p = 0; for (const [size, v] of fields) { size === 2 ? d.setUint16(p, v, true) : d.setUint32(p, v, true); p += size; } return new Uint8Array(d.buffer); };
+        frames.forEach((f, i) => {
+            const name = new TextEncoder().encode(`frame_${String(i).padStart(6, '0')}.png`);
+            const common = [[2,20],[2,0],[2,0],[2,0],[2,33],[4,f.crc],[4,f.size],[4,f.size],[2,name.length],[2,0]];
+            const local = record([[4,0x04034b50], ...common]);
+            const entry = record([[4,0x02014b50],[2,20], ...common, [2,0],[2,0],[2,0],[4,0],[4,offset]]);
+            parts.push(local, name, f.blob); central.push(entry, name);
+            offset += local.length + name.length + f.size; centralSize += entry.length + name.length;
+        });
+        const end = record([[4,0x06054b50],[2,0],[2,0],[2,frames.length],[2,frames.length],[4,centralSize],[4,offset],[2,0]]);
+        return new Blob([...parts, ...central, end], { type: 'application/zip' });
+    }
+
+    // --- UI TOOLS ---
+    function toggleGrid() {
+        if (transitionState > 0 || isRecordingIntro) return; 
+        showGrid = !showGrid; const btn = document.getElementById('btnGrid'); btn.innerText = showGrid ? 'GRID: ON' : 'GRID: OFF'; 
+        if (showGrid) btn.classList.add('active-mode'); else btn.classList.remove('active-mode');
+    }
+
+    function setMode(newMode) {
+        if (transitionState > 0 || isRecordingIntro) return; mode = newMode; currentPolygon = null; currentMultiLine = null;
+        const hintBox = document.getElementById('hintBox'); const zoneTools = document.getElementById('zoneTools'); const lineTools = document.getElementById('lineTools');
+        ['btnMove', 'btnResize', 'btnRecolor', 'btnEditText', 'btnDraw', 'btnLine', 'btnZone', 'btnPing', 'btnKia'].forEach(id => { const el = document.getElementById(id); if (el) el.classList.remove('active-mode'); });
+        zoneTools.style.display = 'none'; lineTools.style.display = 'none';
+
+        const modeData = {
+            'move': {c: 'var(--accent)', t: 'OP-MODE: MOVE<br>> DRAG ENTITIES TO REPOSITION<br>> RIGHT-CLICK TO ADD INTEL<br>> DBL-CLICK TO DELETE'},
+            'resize': {c: '#ffcc00', t: 'OP-MODE: RESIZE<br>> CLICK AND DRAG <b>RIGHT</b> TO ENLARGE | <b>LEFT</b> TO SHRINK'},
+            'recolor': {c: '#ffffff', t: 'OP-MODE: RECOLOR<br>> SELECT COLOR FROM THE TOP BAR<br>> CLICK ANY ENTITY TO APPLY'},
+            'edittext': {c: '#ffffff', t: 'OP-MODE: EDIT TXT<br>> CLICK ANY TEXT BOX TO UPDATE ITS DESIGNATION'},
+            'draw': {c: '#ff1a1a', t: 'OP-MODE: FREEHAND DRAW<br>> CLICK AND DRAG TO DRAW CUSTOM MARKINGS<br>> RIGHT-CLICK TO ADD INTEL'},
+            'line': {c: '#ff1a1a', t: 'OP-MODE: TACTICAL PATH<br>> SINGLE: CLICK & DRAG<br>> STENCIL: PLOT POINTS, CLICK LAST POINT TO FINISH<br>> RIGHT-CLICK TO ADD INTEL'},
+            'zone': {c: '#00e64d', t: 'OP-MODE: SECURE ZONE<br>> CIRCLE/RECT: CLICK & DRAG<br>> STENCIL: PLOT POINTS, CLICK ORIGIN TO CLOSE'},
+            'ping': {c: '#00e64d', t: 'OP-MODE: PING<br>> CLICK TO SEND A TEMPORARY RADAR PING TO YOUR SQUAD'},
+            'camera': {c: '#ffcc00', t: 'OP-MODE: CAMERA VIEW<br>> CLICK ON THE MAP TO PLACE A GROUND CAMERA<br>> YOU WILL BE PROMPTED TO UPLOAD A REFERENCE IMAGE'},
+            'kia': {c: '#ff1a1a', t: 'OP-MODE: CASUALTY / KIA MARKER<br>> CLICK ANY UNIT TO MARK AS DESTROYED OR KIA'}
+        };
+        if (modeData[mode]) { let btnId = 'btn' + mode.charAt(0).toUpperCase() + mode.slice(1); if(btnId === 'btnEdittext') btnId = 'btnEditText'; const btn = document.getElementById(btnId); if(btn) btn.classList.add('active-mode'); hintBox.innerHTML = `<b style='color:${modeData[mode].c};'>${modeData[mode].t}</b>`; hintBox.style.borderLeftColor = modeData[mode].c; }
+        if (mode === 'zone') zoneTools.style.display = 'inline-flex'; if (mode === 'line') lineTools.style.display = 'inline-flex';
+    }
+
+    function addUnit(type, forcedShape = null) {
+        if (isSecureLocked || transitionState > 0 || isRecordingIntro) return;
+        let color = '#ffffff'; if (type === 'gar') color = '#0066ff'; if (type === 'enemy') color = '#ff1a1a'; if (type === 'ally') color = '#00e64d'; if (type === 'objective') color = '#ffcc00';
+        const mods = getModifiers(); const finalShape = forcedShape ? forcedShape : mods.shape;
+        phases[currentPhaseIdx].units.push({ type: type, color: color, shape: finalShape, x: canvas.width/2 + (Math.random()*60-30), y: canvas.height/2 + (Math.random()*60-30), scale: 1.0, bold: mods.bold, angle: 0, description: "", isKIA: false });
+        setMode('move'); saveHistory(); triggerAutoSave();
+    }
+    
+    function addText() {
+        if (isSecureLocked || transitionState > 0 || isRecordingIntro) return;
+        const txt = prompt("INPUT TACTICAL DESIGNATION:"); const mods = getModifiers();
+        if (txt && txt.trim() !== "") { phases[currentPhaseIdx].texts.push({ text: txt.toUpperCase(), x: canvas.width/2, y: canvas.height/2, color: mods.color, boxed: document.getElementById('boxTextCheck').checked, scale: 1.0, bold: mods.bold, description: "" }); setMode('move'); saveHistory(); triggerAutoSave(); }
+    }
+
+    // --- MOUSE EVENTS ---
+    canvas.addEventListener('contextmenu', e => {
+        e.preventDefault(); if (isSecureLocked || transitionState > 0 || isRecordingIntro) return;
+        if (currentPolygon) { currentPolygon = null; return; } if (currentMultiLine) { currentMultiLine = null; return; } if (currentDrawing) { currentDrawing = null; isDragging = false; return; }
+        if (currentHoverTarget) { const newDesc = prompt("ENTER INTEL (DESCRIPTION) FOR THIS OBJECT:", currentHoverTarget.description || ""); if (newDesc !== null) { currentHoverTarget.description = newDesc.trim(); saveHistory(); triggerAutoSave(); } } else alert("NO ENTITY DETECTED. Right-click directly on an object to attach intel.");
+    });
+
+    canvas.addEventListener('mousedown', e => {
+        if (!isSecureLocked && (e.button === 1 || (e.button === 0 && spaceHeld))) { e.preventDefault(); panLast = screenPos(e); return; }
+        if (e.button !== 0 || isSecureLocked || transitionState > 0 || isRecordingIntro) return; 
+        const pos = getMousePos(e); mouseX = pos.x; mouseY = pos.y;
+        
+        if (mode === 'move' || mode === 'resize') {
+            dragTarget = currentHoverTarget; if (dragTarget) { isDragging = true; startScale = dragTarget.scale || 1.0; startMouseX = mouseX; lastMouseX = mouseX; lastMouseY = mouseY; }
+        } else if (mode === 'recolor') {
+            if (currentHoverTarget) { currentHoverTarget.color = document.getElementById('customColorPicker').value; saveHistory(); triggerAutoSave(); }
+        } else if (mode === 'edittext') {
+            if (currentHoverTarget && currentHoverTarget.text !== undefined) { const newText = prompt("UPDATE TACTICAL DESIGNATION:", currentHoverTarget.text); if (newText !== null && newText.trim() !== "") { currentHoverTarget.text = newText.trim().toUpperCase(); saveHistory(); triggerAutoSave(); } }
+        } else if (mode === 'kia') {
+            if (currentHoverTarget && currentHoverTarget.type !== undefined) { currentHoverTarget.isKIA = !currentHoverTarget.isKIA; saveHistory(); triggerAutoSave(); }
+        } else if (mode === 'line') {
+            const lShape = document.getElementById('lineShape').value; const mods = getModifiers(); const isInv = document.getElementById('pathInvisibleCheck').checked;
+            if (lShape === 'multi') {
+                if (!currentMultiLine) { currentMultiLine = { shape: 'multi', points: [{x: mouseX, y: mouseY}], color: mods.color, scale: 1.0, bold: mods.bold, invisible: isInv, description: "" }; } 
+                else {
+                    const lastPt = currentMultiLine.points[currentMultiLine.points.length - 1];
+                    if (Math.hypot(mouseX - lastPt.x, mouseY - lastPt.y) < 20 && currentMultiLine.points.length >= 2) { phases[currentPhaseIdx].lines.push(currentMultiLine); currentMultiLine = null; saveHistory(); triggerAutoSave(); } 
+                    else { currentMultiLine.points.push({x: mouseX, y: mouseY}); }
+                }
+            } else { isDragging = true; currentLine = { x: mouseX, y: mouseY, x1: mouseX, y1: mouseY, x2: mouseX, y2: mouseY, color: mods.color, scale: 1.0, bold: mods.bold, invisible: isInv, description: "" }; }
+        } else if (mode === 'draw') {
+            isDragging = true; const mods = getModifiers(); currentDrawing = { points: [{x: mouseX, y: mouseY}], color: mods.color, bold: mods.bold, description: "" };
+        } else if (mode === 'ping') {
+            activePings.push({ x: mouseX, y: mouseY, radius: 0, alpha: 1, color: getModifiers().color }); 
+        } else if (mode === 'zone') {
+            const shapeType = document.getElementById('zoneShape').value; const mods = getModifiers(); const isStriped = document.getElementById('zoneStripedCheck').checked;
+            if (shapeType === 'polygon') {
+                if (!currentPolygon) currentPolygon = { points: [{x: mouseX, y: mouseY}], color: mods.color, bold: mods.bold, striped: isStriped };
+                else {
+                    const distToStart = Math.hypot(mouseX - currentPolygon.points[0].x, mouseY - currentPolygon.points[0].y);
+                    if (distToStart < 20 && currentPolygon.points.length >= 3) {
+                        let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity; currentPolygon.points.forEach(p => { minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x); minY = Math.min(minY, p.y); maxY = Math.max(maxY, p.y); });
+                        let cx = (minX + maxX) / 2; let cy = (minY + maxY) / 2; let relPoints = currentPolygon.points.map(p => ({x: p.x - cx, y: p.y - cy}));
+                        phases[currentPhaseIdx].zones.push({ shape: 'polygon', x: cx, y: cy, w: maxX - minX, h: maxY - minY, points: relPoints, color: currentPolygon.color, bold: currentPolygon.bold, striped: currentPolygon.striped, scale: 1.0, description: "" });
+                        currentPolygon = null; saveHistory(); triggerAutoSave();
+                    } else currentPolygon.points.push({x: mouseX, y: mouseY});
+                }
+            } else { isDragging = true; currentZone = { x: mouseX, y: mouseY, w: 0, h: 0, r: 0, shape: shapeType, striped: isStriped, color: mods.color, scale: 1.0, bold: mods.bold, description: "" }; }
+        }
+    });
+
+    canvas.addEventListener('dblclick', e => {
+        if (mode !== 'move' || spaceHeld || isSecureLocked || transitionState > 0 || isRecordingIntro) return;
+        if (currentHoverTarget) {
+            const phase = phases[currentPhaseIdx];
+            if (phase.texts && phase.texts.includes(currentHoverTarget)) phase.texts.splice(phase.texts.indexOf(currentHoverTarget), 1);
+            else if (phase.units && phase.units.includes(currentHoverTarget)) phase.units.splice(phase.units.indexOf(currentHoverTarget), 1);
+            else if (phase.lines && phase.lines.includes(currentHoverTarget)) phase.lines.splice(phase.lines.indexOf(currentHoverTarget), 1);
+            else if (phase.zones && phase.zones.includes(currentHoverTarget)) phase.zones.splice(phase.zones.indexOf(currentHoverTarget), 1);
+            else if (phase.drawings && phase.drawings.includes(currentHoverTarget)) phase.drawings.splice(phase.drawings.indexOf(currentHoverTarget), 1);
+            else if (phase.cameras && phase.cameras.includes(currentHoverTarget)) phase.cameras.splice(phase.cameras.indexOf(currentHoverTarget), 1);
+            resetInteractions(); saveHistory(); triggerAutoSave();
+        }
+    });
+
+    window.addEventListener('mousemove', e => {
+        if (panLast) { const p = screenPos(e); view.x -= (p.x - panLast.x) / view.z; view.y -= (p.y - panLast.y) / view.z; panLast = p; clampView(); return; }
+        if (isSecureLocked || transitionState > 0 || isRecordingIntro) return;
+        const pos = getMousePos(e); mouseX = pos.x; mouseY = pos.y;
+        if (!isDragging && mode !== 'line' && mode !== 'zone' && mode !== 'draw' && mode !== 'ping') currentHoverTarget = getHoveredObject(mouseX, mouseY);
+        else currentHoverTarget = null;
+
+        if (!isDragging) return;
+
+        if (mode === 'move' && dragTarget) {
+            const dx = mouseX - lastMouseX; const dy = mouseY - lastMouseY;
+            if (dragTarget.w !== undefined && dragTarget.x1 === undefined) { dragTarget.x += dx; dragTarget.y += dy; } 
+            else if (dragTarget.x1 !== undefined) { dragTarget.x1 += dx; dragTarget.y1 += dy; dragTarget.x2 += dx; dragTarget.y2 += dy; } 
+            else if (dragTarget.points && dragTarget.shape !== 'polygon' && dragTarget.shape !== 'multi') { dragTarget.points.forEach(p => { p.x += dx; p.y += dy; }); } 
+            else if (dragTarget.shape === 'multi') { dragTarget.points.forEach(p => { p.x += dx; p.y += dy; }); }
+            else { dragTarget.x += dx; dragTarget.y += dy; } 
+        } else if (mode === 'resize' && dragTarget) {
+            if (dragTarget.scale !== undefined) dragTarget.scale = Math.max(0.2, startScale + ((mouseX - startMouseX) * 0.01));
+        } else if (mode === 'line' && currentLine) {
+            currentLine.x2 = mouseX; currentLine.y2 = mouseY;
+        } else if (mode === 'draw' && currentDrawing) {
+            if (Math.hypot(mouseX - currentDrawing.points[currentDrawing.points.length - 1].x, mouseY - currentDrawing.points[currentDrawing.points.length - 1].y) > 3) { currentDrawing.points.push({x: mouseX, y: mouseY}); }
+        } else if (mode === 'zone' && currentZone) {
+            currentZone.w = mouseX - currentZone.x; currentZone.h = mouseY - currentZone.y;
+            currentZone.r = Math.hypot(currentZone.w, currentZone.h);
+        }
+        lastMouseX = mouseX; lastMouseY = mouseY;
+    });
+
+    window.addEventListener('mouseup', (e) => {
+        if (panLast) { panLast = null; return; }
+        if (e.button !== 0 || isSecureLocked || transitionState > 0 || isRecordingIntro) return; 
+        const phase = phases[currentPhaseIdx]; if(!phase.drawings) phase.drawings = [];
+        let actionOccurred = false;
+        
+        if (mode === 'line' && currentLine) {
+            if (Math.hypot(currentLine.x2 - currentLine.x1, currentLine.y2 - currentLine.y1) > 10) { phase.lines.push(currentLine); actionOccurred = true; } 
+            currentLine = null;
+        } else if (mode === 'draw' && currentDrawing) {
+            if (currentDrawing.points.length > 2) { phase.drawings.push(currentDrawing); actionOccurred = true; }
+            currentDrawing = null;
+        } else if (mode === 'zone' && currentZone) {
+            if (Math.max(Math.abs(currentZone.w), Math.abs(currentZone.h)) > 10) { phase.zones.push(currentZone); actionOccurred = true; } 
+            currentZone = null;
+        }
+        
+        if (isDragging && dragTarget) { actionOccurred = true; }
+        isDragging = false; dragTarget = null; currentHoverTarget = getHoveredObject(mouseX, mouseY);
+        
+        if(actionOccurred) { saveHistory(); triggerAutoSave(); }
+    });
+
+    // --- CANVAS RENDERERS ---
+    function drawShape(context, shape, cx, cy, size, angle = 0) {
+        context.save(); context.translate(cx, cy); context.rotate(angle); context.beginPath();
+        if (shape === 'square') { context.rect(-size, -size, size*2, size*2); } 
+        else if (shape === 'triangle') { context.moveTo(0, -size*1.2); context.lineTo(size*1.1, size*0.9); context.lineTo(-size*1.1, size*0.9); context.closePath(); } 
+        else if (shape === 'plane') { context.moveTo(0, -size*1.2); context.lineTo(size*0.2, -size*0.4); context.lineTo(size*1.2, 0); context.lineTo(size*1.2, size*0.3); context.lineTo(size*0.25, size*0.5); context.lineTo(size*0.15, size*0.9); context.lineTo(size*0.5, size*1.1); context.lineTo(size*0.5, size*1.3); context.lineTo(0, size*1.1); context.lineTo(-size*0.5, size*1.3); context.lineTo(-size*0.5, size*1.1); context.lineTo(-size*0.15, size*0.9); context.lineTo(-size*0.25, size*0.5); context.lineTo(-size*1.2, size*0.3); context.lineTo(-size*1.2, 0); context.lineTo(-size*0.2, -size*0.4); context.closePath(); } 
+        else if (shape === 'tank') { 
+            context.rect(-size*0.4, -size*0.9, size*0.8, size*1.6); 
+            context.rect(-size*0.9, -size*0.6, size*0.4, size*1.4); 
+            context.rect(size*0.5, -size*0.6, size*0.4, size*1.4); 
+            context.rect(-size*0.15, -size*1.3, size*0.1, size*0.6); 
+            context.rect(size*0.05, -size*1.3, size*0.1, size*0.6); 
+            context.arc(0, 0, size*0.45, 0, Math.PI*2); 
+        }
+        else if (shape === 'atte') { 
+            context.moveTo(0, -size*1.1); context.lineTo(size*0.5, -size*0.7); context.lineTo(size*0.6, size*0.7); context.lineTo(0, size*1.1); context.lineTo(-size*0.6, size*0.7); context.lineTo(-size*0.5, -size*0.7); context.closePath();
+            context.rect(size*0.4, -size*0.85, size*0.6, size*0.25); 
+            context.rect(size*0.5, -size*0.15, size*0.7, size*0.3); 
+            context.rect(size*0.4, size*0.55, size*0.6, size*0.25); 
+            context.rect(-size*1.0, -size*0.85, size*0.6, size*0.25); 
+            context.rect(-size*1.2, -size*0.15, size*0.7, size*0.3); 
+            context.rect(-size*1.0, size*0.55, size*0.6, size*0.25); 
+            context.rect(-size*0.15, -size*1.4, size*0.3, size*1.2); 
+            context.rect(size*0.2, -size*1.2, size*0.15, size*0.4); 
+            context.rect(-size*0.35, -size*1.2, size*0.15, size*0.4); 
+        }
+        else if (shape === 'star') {
+            // Star handled explicitly in unit render loop due to text scaling
+        }
+        else { context.arc(0, 0, size, 0, Math.PI*2); }
+        context.restore();
+    }
+
+    function drawSegment(context, x1, y1, x2, y2, color, bold, scale, timeParam, invisible = false) {
+        const dx = x2 - x1; const dy = y2 - y1; const dist = Math.hypot(dx, dy); if (dist < 5) return; 
+        context.save(); context.translate(x1, y1); context.rotate(Math.atan2(dy, dx));
+        context.beginPath(); context.moveTo(0, 0); context.lineTo(dist, 0);
+        context.strokeStyle = color; context.globalAlpha = invisible ? 0.15 : 0.25; context.lineWidth = (bold ? 8 : 4) * scale; context.stroke();
+        context.globalAlpha = invisible ? 0.35 : 1.0; 
+        const chevSpace = 35 * scale; const offset = (timeParam * 0.025 * scale) % chevSpace; context.lineWidth = (bold ? 5 : 2.5) * scale; context.lineCap = 'square'; context.lineJoin = 'miter';
+        context.beginPath(); context.rect(0, -15*scale, dist, 30*scale); context.clip();
+        for (let x = offset - chevSpace; x <= dist + chevSpace; x += chevSpace) { context.beginPath(); context.moveTo(x - 12*scale, -8*scale); context.lineTo(x, 0); context.lineTo(x - 12*scale, 8*scale); context.stroke(); }
+        context.restore();
+    }
+
+    function drawBaseMap() {
+        let startX = 0, startY = 0, mapW = canvas.width, mapH = canvas.height;
+        const isMGRS = document.getElementById('mgrsCheck').checked; const gPrefix = document.getElementById('mgrsPrefix').value;
+        if (backgroundImage) { 
+            const imgRatio = backgroundImage.width / backgroundImage.height; const canvasRatio = canvas.width / canvas.height;
+            if (imgRatio > canvasRatio) { mapW = canvas.width; mapH = canvas.width / imgRatio; startX = 0; startY = (canvas.height - mapH) / 2; } 
+            else { mapH = canvas.height; mapW = canvas.height * imgRatio; startX = (canvas.width - mapW) / 2; startY = 0; }
+            drawMap(startX, startY, mapW, mapH);
+        } else {
+            ctx.fillStyle = themeBase; ctx.fillRect(0,0, canvas.width, canvas.height); ctx.strokeStyle = themeLine; ctx.lineWidth = 1;
+            for(let i=0; i<canvas.width; i+=40) { ctx.beginPath(); ctx.moveTo(i,0); ctx.lineTo(i,canvas.height); ctx.stroke(); }
+            for(let i=0; i<canvas.height; i+=40) { ctx.beginPath(); ctx.moveTo(0,i); ctx.lineTo(canvas.width,i); ctx.stroke(); }
+        }
+        
+        if (showGrid) {
+            ctx.save();
+            const cols = gridDivisions[Math.min(currentCellSizeIdx, gridDivisions.length - 1)] || 24; const cSize = mapW / cols; const rows = Math.floor(mapH / cSize);
+            const uColor = document.getElementById('gridColorPicker').value; ctx.strokeStyle = hexToRgba(uColor, 0.5); ctx.lineWidth = 3 / view.z; 
+            ctx.beginPath();
+            for (let i = 0; i <= cols; i++) { ctx.moveTo(startX + (i * cSize), startY); ctx.lineTo(startX + (i * cSize), startY + mapH); }
+            for (let j = 0; j <= rows; j++) { ctx.moveTo(startX, startY + (j * cSize)); ctx.lineTo(startX + mapW, startY + (j * cSize)); }
+            ctx.stroke();
+
+            // Labels stay pinned to the visible edge at any zoom
+            ctx.setTransform(1, 0, 0, 1, 0, 0);
+            const mx = (startX - view.x) * view.z, my = (startY - view.y) * view.z, c = cSize * view.z;
+            const left = Math.max(0, mx), top = Math.max(0, my);
+            ctx.fillStyle = 'rgba(8, 10, 13, 0.85)'; ctx.fillRect(left, top, mapW * view.z, 24); ctx.fillRect(left, top, 32, mapH * view.z); 
+            ctx.fillStyle = hexToRgba(uColor, 0.95); ctx.textAlign = "center"; ctx.textBaseline = "middle";
+
+            for (let i = 0; i < cols; i++) { 
+                let labelX = isMGRS ? String(i).padStart(2, '0') : getColLabel(i); ctx.font = isMGRS ? "bold 12px 'Courier New', Courier, monospace" : "bold 14px 'Courier New', Courier, monospace";
+                ctx.fillText(labelX, mx + (i * c) + (c / 2), top + 12); 
+            } 
+            for (let j = 0; j < rows; j++) { 
+                let labelY = isMGRS ? String(j).padStart(2, '0') : (j + 1); ctx.font = isMGRS ? "bold 12px 'Courier New', Courier, monospace" : "bold 14px 'Courier New', Courier, monospace";
+                ctx.fillText(labelY, left + 16, my + (j * c) + (c / 2)); 
+            }
+            let cornerW = (isMGRS && gPrefix.trim() !== "") ? Math.max(80, c) : 32;
+            ctx.fillStyle = 'rgba(10, 12, 16, 1)'; ctx.fillRect(left, top, cornerW, 24);
+            if (isMGRS && gPrefix.trim() !== "") { ctx.fillStyle = '#ffcc00'; ctx.font = "bold 12px 'Courier New', Courier, monospace"; ctx.fillText(gPrefix, left + cornerW / 2, top + 12); }
+            ctx.restore();
+        }
+    }
+
+    function drawTacticalElements(context, phaseData, timeParam) {
+        (phaseData.zones || []).forEach(z => {
+            const zScale = z.scale || 1.0; context.save(); context.beginPath();
+            if (z.shape === 'circle') context.arc(z.x, z.y, z.r * zScale, 0, Math.PI*2);
+            else if (z.shape === 'rect') context.rect(z.x, z.y, z.w * zScale, z.h * zScale);
+            else if (z.shape === 'polygon') { context.moveTo(z.x + z.points[0].x * zScale, z.y + z.points[0].y * zScale); for (let i = 1; i < z.points.length; i++) context.lineTo(z.x + z.points[i].x * zScale, z.y + z.points[i].y * zScale); context.closePath(); }
+            context.clip(); context.fillStyle = hexToRgba(z.color, 0.15); context.fill(); 
+            if (z.striped) {
+                context.save(); let cx = z.x, cy = z.y, maxDim = 0;
+                if (z.shape === 'circle') maxDim = z.r * 2 * zScale; else { cx = z.x + (z.w * zScale)/2; cy = z.y + (z.h * zScale)/2; maxDim = Math.hypot(z.w * zScale, z.h * zScale) * 1.5; }
+                context.translate(cx, cy); context.rotate(-Math.PI / 4); context.strokeStyle = hexToRgba(z.color, 0.4); context.lineWidth = 12 * zScale; 
+                const spacing = 24 * zScale; const speed = 0.025 * zScale; const offset = (timeParam * speed) % spacing; context.beginPath(); 
+                for (let i = -maxDim; i <= maxDim; i += spacing) { context.moveTo(-maxDim, i + offset); context.lineTo(maxDim, i + offset); } context.stroke(); context.restore();
+            }
+            context.restore(); context.beginPath();
+            if (z.shape === 'circle') context.arc(z.x, z.y, z.r * zScale, 0, Math.PI*2);
+            else if (z.shape === 'rect') context.rect(z.x, z.y, z.w * zScale, z.h * zScale);
+            else if (z.shape === 'polygon') { context.moveTo(z.x + z.points[0].x * zScale, z.y + z.points[0].y * zScale); for (let i = 1; i < z.points.length; i++) context.lineTo(z.x + z.points[i].x * zScale, z.y + z.points[i].y * zScale); context.closePath(); }
+            context.strokeStyle = z.color; context.lineWidth = (z.bold ? 4 : 2) * zScale; context.stroke();
+            if (dragTarget === z && !isPlaying && !isRecordingIntro) { context.strokeStyle = '#ffffff'; context.setLineDash([5, 5]); context.stroke(); context.setLineDash([]); }
+        });
+
+        (phaseData.lines || []).forEach(l => {
+            const lScale = l.scale || 1.0;
+            if (isPlaying && l.invisible) return; 
+            if (dragTarget === l && !isPlaying && !isRecordingIntro) { context.save(); context.strokeStyle = '#ffffff'; context.globalAlpha = 0.5; context.lineWidth = 12 * lScale; context.beginPath(); if (l.shape === 'multi') { context.moveTo(l.points[0].x, l.points[0].y); for(let i=1; i<l.points.length; i++) context.lineTo(l.points[i].x, l.points[i].y); } else { context.moveTo(l.x1, l.y1); context.lineTo(l.x2, l.y2); } context.stroke(); context.restore(); }
+            if (l.shape === 'multi') { for(let i=0; i<l.points.length-1; i++) drawSegment(context, l.points[i].x, l.points[i].y, l.points[i+1].x, l.points[i+1].y, l.color, l.bold, lScale, timeParam, l.invisible); } else { drawSegment(context, l.x1, l.y1, l.x2, l.y2, l.color, l.bold, lScale, timeParam, l.invisible); }
+        });
+
+        (phaseData.drawings || []).forEach(d => {
+            if (d.points.length < 2) return; context.beginPath(); context.moveTo(d.points[0].x, d.points[0].y); for(let i=1; i<d.points.length; i++) context.lineTo(d.points[i].x, d.points[i].y); context.strokeStyle = d.color; context.lineWidth = d.bold ? 4 : 2; context.lineJoin = 'round'; context.lineCap = 'round'; context.stroke();
+            if (dragTarget === d && !isPlaying && !isRecordingIntro) { context.strokeStyle = '#ffffff'; context.lineWidth = 1; context.setLineDash([5, 5]); context.stroke(); context.setLineDash([]); }
+        });
+
+        (phaseData.cameras || []).forEach(c => {
+            context.save(); context.translate(c.x, c.y); context.scale(iconScale, iconScale);
+            context.fillStyle = hexToRgba(c.color, 0.2); context.strokeStyle = c.color; context.lineWidth = 2;
+            context.beginPath(); context.moveTo(-12, -6); context.lineTo(-6, -12); context.lineTo(6, -12); context.lineTo(12, -6); context.lineTo(12, 10); context.lineTo(-12, 10); context.closePath(); context.fill(); context.stroke();
+            context.fillStyle = '#0a0c0e'; context.beginPath(); context.arc(0, 1, 5, 0, Math.PI*2); context.fill(); context.strokeStyle = c.color; context.stroke();
+            context.fillStyle = c.color; context.beginPath(); context.arc(7, -3, 1.5, 0, Math.PI*2); context.fill();
+            if (dragTarget === c && !isPlaying && !isRecordingIntro) { context.strokeStyle = '#ffffff'; context.setLineDash([3, 3]); context.strokeRect(-16, -16, 32, 32); context.setLineDash([]); }
+            context.restore();
+        });
+
+        (phaseData.units || []).forEach(u => {
+            const uScale = (u.scale || 1.0) * iconScale; const currentSize = 16 * uScale; const strokeW = (u.bold ? 4 : 2) * uScale; const innerStrokeW = 1.5 * uScale;
+            let cx = u.x; let cy = u.y; let rot = u.angle || 0;
+            if (activeAnimations.has(u)) { let anim = activeAnimations.get(u); cx = anim.pos.x; cy = anim.pos.y; rot = anim.angle; }
+            
+            context.save(); context.translate(cx, cy); context.rotate(rot);
+            if (u.isKIA) { context.globalAlpha = 0.35; } 
+
+            const isSpecialist = u.shape === 'star';
+            if (isSpecialist) {
+                context.font = `bold ${32*uScale}px 'Courier New', Courier, monospace`; context.textAlign = "center"; context.textBaseline = "middle"; context.fillStyle = u.color; context.fillText('★', 0, 2*uScale); 
+                context.beginPath(); context.arc(0, 0, currentSize*1.1, 0, Math.PI*2); context.fillStyle = "rgba(0,0,0,0.1)"; context.fill(); context.lineWidth = strokeW/1.5; context.strokeStyle = '#000000'; context.stroke();
+            } else {
+                context.fillStyle = "rgba(0,0,0,0.6)"; drawShape(context, u.shape, 0, 4*uScale, currentSize); context.fill(); context.fillStyle = u.color; drawShape(context, u.shape, 0, 0, currentSize); context.fill(); context.strokeStyle = '#000000'; context.lineWidth = strokeW; context.stroke();
+                context.save(); const scaleDown = Math.max(0.1, (currentSize - strokeW) / currentSize); context.scale(scaleDown, scaleDown); context.strokeStyle = 'rgba(255,255,255,0.4)'; context.lineWidth = innerStrokeW / scaleDown; drawShape(context, u.shape, 0, 0, currentSize); context.stroke(); context.restore();
+            }
+
+            if (u.isKIA) {
+                context.globalAlpha = 1.0; context.strokeStyle = '#ff1a1a'; context.lineWidth = 3 * uScale; context.beginPath();
+                let xSize = currentSize * 0.55; 
+                context.moveTo(-xSize, -xSize); context.lineTo(xSize, xSize); context.moveTo(xSize, -xSize); context.lineTo(-xSize, xSize); context.stroke();
+            }
+
+            if (dragTarget === u && !isPlaying && !isRecordingIntro) { context.strokeStyle = '#ffffff'; context.lineWidth = 2; context.setLineDash([4, 4]); let bbSize = isSpecialist ? currentSize*1.4 : currentSize*1.3; context.strokeRect(-bbSize, -bbSize, bbSize*2, bbSize*2); context.setLineDash([]); }
+            context.restore();
+        });
+
+        (phaseData.texts || []).forEach(t => {
+            const tScale = t.scale || 1.0;
+            context.save(); const fontSize = Math.floor(16 * tScale); ctx.font = `${t.bold ? "bold" : "normal"} ${fontSize}px 'Courier New', Courier, monospace`;
+            const w = context.measureText(t.text).width; const boxPad = 8 * tScale; const boxH = fontSize * 1.5; context.translate(t.x, t.y);
+            
+            if (t.boxed) {
+                ctx.fillStyle = "rgba(10, 12, 10, 0.85)"; ctx.strokeStyle = t.color; ctx.lineWidth = (t.bold ? 3 : 1.5) * tScale; 
+                ctx.fillRect(-w/2 - boxPad, -boxH + (fontSize*0.35), w + boxPad*2, boxH); ctx.strokeRect(-w/2 - boxPad, -boxH + (fontSize*0.35), w + boxPad*2, boxH); 
+            }
+            context.fillStyle = t.color; context.textAlign = "center"; context.fillText(t.text, 0, 0);
+
+            if (dragTarget === t && !isPlaying && !isRecordingIntro) { context.strokeStyle = '#ffffff'; context.lineWidth = 2; context.setLineDash([4, 4]); context.strokeRect(-w/2 - boxPad - 4, -boxH + (fontSize*0.35) - 4, w + boxPad*2 + 8, boxH + 8); context.setLineDash([]); }
+            context.restore();
+        });
+    }
+
+    function drawTransitionOverlay() {
+        if (transitionAlpha <= 0) return;
+        ctx.save(); ctx.globalAlpha = transitionAlpha; ctx.fillStyle = 'rgba(10, 16, 24, 0.7)'; ctx.fillRect(0, 0, canvas.width, canvas.height); ctx.fillStyle = hexToRgba(themeColor, 0.1); for(let i=0; i<canvas.height; i+=4) { ctx.fillRect(0, i, canvas.width, 1); }
+        const fontSize = Math.max(30, canvas.width * 0.04); ctx.font = `bold ${fontSize}px 'Courier New', Courier, monospace`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        const textToDraw = transitionText; const letterSpacing = 8; let currentX = canvas.width / 2; const cy = canvas.height / 2;
+        ctx.shadowColor = hexToRgba(themeColor, 0.8); ctx.shadowBlur = 20; ctx.fillStyle = 'rgba(10, 16, 24, 0.9)'; ctx.strokeStyle = themeColor; ctx.lineWidth = 4;
+        let totalWidth = 0; for (let i = 0; i < textToDraw.length; i++) { totalWidth += ctx.measureText(textToDraw[i]).width + (i < textToDraw.length - 1 ? letterSpacing : 0); }
+        const bW = totalWidth + 80; const bH = fontSize + 40; ctx.fillRect(currentX - bW/2, cy - bH/2, bW, bH); ctx.strokeRect(currentX - bW/2, cy - bH/2, bW, bH);
+        ctx.shadowBlur = 10; ctx.fillStyle = themeColor; let startX = currentX - totalWidth / 2;
+        for (let i = 0; i < textToDraw.length; i++) { const char = textToDraw[i]; const charWidth = ctx.measureText(char).width; ctx.fillText(char, startX + charWidth/2, cy); startX += charWidth + letterSpacing; }
+        ctx.restore();
+    }
+
+    function drawRecordingIntro(elapsed) {
+        let overlayAlpha = 1.0; let textAlpha = 0.0; let currentText = "";
+        if (elapsed < 300) { textAlpha = elapsed/300; currentText = operationName; } else if (elapsed < 1200) { textAlpha = 1; currentText = operationName; } else if (elapsed < 1500) { textAlpha = 1 - (elapsed-1200)/300; currentText = operationName; } else if (elapsed < 1800) { textAlpha = (elapsed-1500)/300; currentText = phases[currentPhaseIdx].name || `PHASE ${currentPhaseIdx + 1}`; } else if (elapsed < 2700) { textAlpha = 1; currentText = phases[currentPhaseIdx].name || `PHASE ${currentPhaseIdx + 1}`; } else if (elapsed <= 3000) { let fadeOut = 1 - (elapsed-2700)/300; textAlpha = fadeOut; overlayAlpha = fadeOut; currentText = phases[currentPhaseIdx].name || `PHASE ${currentPhaseIdx + 1}`; }
+        ctx.save(); ctx.globalAlpha = overlayAlpha; ctx.fillStyle = '#050608'; ctx.fillRect(0, 0, canvas.width, canvas.height); ctx.fillStyle = hexToRgba(themeColor, 0.1); for(let i=0; i<canvas.height; i+=4) { ctx.fillRect(0, i, canvas.width, 1); }
+        if (textAlpha > 0) {
+            ctx.globalAlpha = textAlpha; const fontSize = Math.max(30, canvas.width * 0.04); ctx.font = `bold ${fontSize}px 'Courier New', Courier, monospace`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+            const letterSpacing = 8; let currentX = canvas.width / 2; const cy = canvas.height / 2;
+            ctx.shadowColor = hexToRgba(themeColor, 0.8); ctx.shadowBlur = 20; ctx.fillStyle = 'rgba(10, 16, 24, 0.9)'; ctx.strokeStyle = themeColor; ctx.lineWidth = 4;
+            let totalWidth = 0; for (let i = 0; i < currentText.length; i++) { totalWidth += ctx.measureText(currentText[i]).width + (i < currentText.length - 1 ? letterSpacing : 0); }
+            const bW = totalWidth + 80; const bH = fontSize + 40; ctx.fillRect(currentX - bW/2, cy - bH/2, bW, bH); ctx.strokeRect(currentX - bW/2, cy - bH/2, bW, bH);
+            ctx.shadowBlur = 10; ctx.fillStyle = themeColor; let startX = currentX - totalWidth / 2;
+            for (let i = 0; i < currentText.length; i++) { const char = currentText[i]; const charWidth = ctx.measureText(char).width; ctx.fillText(char, startX + charWidth/2, cy); startX += charWidth + letterSpacing; }
+        }
+        ctx.restore();
+    }
+
+    // --- MAIN ANIMATION LOOP ---
+    function animate(time) {
+        ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); ctx.fillStyle = themeBase; ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        if (isPlaying) {
+            let timeToUse = isPaused ? pauseStartTime : time; let elapsed = timeToUse - playStartTime - totalPausedTime; let progress = Math.min(elapsed / PLAY_DURATION, 1.0);
+            for (let [u, anim] of activeAnimations.entries()) {
+                let targetDist = progress * anim.total; let currentDist = 0; let found = false;
+                for (let i = 0; i < anim.lengths.length; i++) {
+                    if (currentDist + anim.lengths[i] >= targetDist) {
+                        let segProgress = (targetDist - currentDist) / anim.lengths[i]; let p1 = anim.path[i]; let p2 = anim.path[i+1];
+                        anim.pos.x = p1.x + (p2.x - p1.x) * segProgress; anim.pos.y = p1.y + (p2.y - p1.y) * segProgress; anim.angle = Math.atan2(p2.y - p1.y, p2.x - p1.x) + Math.PI/2; found = true; break;
+                    }
+                    currentDist += anim.lengths[i];
+                }
+                if (!found && anim.path.length > 0) { let last = anim.path[anim.path.length - 1]; let prev = anim.path[Math.max(0, anim.path.length - 2)]; anim.pos.x = last.x; anim.pos.y = last.y; anim.angle = Math.atan2(last.y - prev.y, last.x - prev.x) + Math.PI/2; }
+            }
+            if (progress >= 1.0 && !isPaused) { if (!playFinishedTime) playFinishedTime = time; else if (time - playFinishedTime > 1000) { if (isRecording && currentPhaseIdx < phases.length - 1) { triggerSmoothTransition(currentPhaseIdx + 1); } } } else { playFinishedTime = null; }
+        } else { playFinishedTime = null; }
+
+        if (isRecordingIntro) {
+            if (!recIntroStartTime) recIntroStartTime = time; let elapsed = time - recIntroStartTime;
+            if (elapsed > 3000) { isRecordingIntro = false; } else { ctx.setTransform(view.z, 0, 0, view.z, -view.x * view.z, -view.y * view.z); drawBaseMap(); drawTacticalElements(ctx, phases[currentPhaseIdx], time); ctx.setTransform(1, 0, 0, 1, 0, 0); drawRecordingIntro(elapsed); nextFrame(); return; }
+        }
+
+        let transSweepProgress = 0;
+        if (transitionState === 1 || transitionState === 3) {
+            if (!transitionStartTime) transitionStartTime = time; let elapsed = time - transitionStartTime;
+            if (elapsed < 200) { transitionAlpha = elapsed / 200; transSweepProgress = 0; } else if (elapsed < 800) { transitionAlpha = 1; transSweepProgress = (elapsed - 200) / 600; if (transitionState === 3 && transitionCallback) { transitionCallback(); transitionCallback = null; } } else if (elapsed < 1000) { if (transitionState === 1 && currentPhaseIdx !== transNewIdx) { currentPhaseIdx = transNewIdx; syncPhasePointers(); } transitionAlpha = 1 - ((elapsed - 800) / 200); transSweepProgress = 1; } else { if (transitionState === 1 && currentPhaseIdx !== transNewIdx) { currentPhaseIdx = transNewIdx; syncPhasePointers(); } transitionState = 0; transitionAlpha = 0; transitionStartTime = null; }
+        }
+
+        if (isSecureLocked) {
+            ctx.fillStyle = themeBase; ctx.fillRect(0,0, canvas.width, canvas.height); ctx.strokeStyle = themeLine; ctx.lineWidth = 1;
+            for(let i=0; i<canvas.width; i+=40) { ctx.beginPath(); ctx.moveTo(i,0); ctx.lineTo(i,canvas.height); ctx.stroke(); }
+            for(let i=0; i<canvas.height; i+=40) { ctx.beginPath(); ctx.moveTo(0,i); ctx.lineTo(canvas.width,i); ctx.stroke(); } nextFrame(); return; 
+        }
+        
+        ctx.setTransform(view.z, 0, 0, view.z, -view.x * view.z, -view.y * view.z);
+        drawBaseMap();
+
+        if (transitionState === 0 || transitionState === 3) { drawTacticalElements(ctx, phases[currentPhaseIdx], time); } 
+        else if (transitionState === 1) {
+            let sweepX = canvas.width * transSweepProgress; 
+            ctx.save(); ctx.beginPath(); ctx.rect(-1e6, -1e6, sweepX + 1e6, 2e6); ctx.clip(); drawTacticalElements(ctx, phases[transNewIdx], time); ctx.restore();
+            ctx.save(); ctx.beginPath(); ctx.rect(sweepX, -1e6, 1e6, 2e6); ctx.clip(); drawTacticalElements(ctx, phases[transOldIdx], time); ctx.restore();
+            if (transSweepProgress > 0 && transSweepProgress < 1) { ctx.beginPath(); ctx.moveTo(sweepX, 0); ctx.lineTo(sweepX, canvas.height); ctx.strokeStyle = themeColor; ctx.lineWidth = 4; ctx.shadowColor = themeColor; ctx.shadowBlur = 15; ctx.stroke(); ctx.shadowBlur = 0; }
+        }
+
+        if (currentPolygon && transitionState === 0) {
+            ctx.save(); ctx.strokeStyle = currentPolygon.color; ctx.lineWidth = currentPolygon.bold ? 4 : 2; ctx.beginPath(); ctx.moveTo(currentPolygon.points[0].x, currentPolygon.points[0].y);
+            for(let i=1; i<currentPolygon.points.length; i++) ctx.lineTo(currentPolygon.points[i].x, currentPolygon.points[i].y);
+            const distToStart = Math.hypot(mouseX - currentPolygon.points[0].x, mouseY - currentPolygon.points[0].y); const canClose = distToStart < 20 && currentPolygon.points.length >= 3;
+            if (canClose) ctx.lineTo(currentPolygon.points[0].x, currentPolygon.points[0].y); else ctx.lineTo(mouseX, mouseY);
+            ctx.stroke(); ctx.beginPath(); ctx.arc(currentPolygon.points[0].x, currentPolygon.points[0].y, 6, 0, Math.PI*2); ctx.fillStyle = canClose ? '#00ff00' : currentPolygon.color; if (canClose) { ctx.shadowColor = '#00ff00'; ctx.shadowBlur = 10; }
+            ctx.fill(); if (canClose) { ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 2; ctx.stroke(); } ctx.restore();
+        }
+
+        if (currentZone && transitionState === 0) {
+            ctx.save(); ctx.beginPath(); if (currentZone.shape === 'circle') ctx.arc(currentZone.x, currentZone.y, currentZone.r, 0, Math.PI*2); else if (currentZone.shape === 'rect') ctx.rect(currentZone.x, currentZone.y, currentZone.w, currentZone.h);
+            ctx.clip(); ctx.fillStyle = hexToRgba(currentZone.color, 0.15); ctx.fill(); 
+            if (currentZone.striped) {
+                ctx.save(); let cx = currentZone.x, cy = currentZone.y, maxDim = 0; if (currentZone.shape === 'circle') maxDim = currentZone.r * 2; else { cx = currentZone.x + currentZone.w/2; cy = currentZone.y + currentZone.h/2; maxDim = Math.hypot(currentZone.w, currentZone.h) * 1.5; }
+                ctx.translate(cx, cy); ctx.rotate(-Math.PI / 4); ctx.strokeStyle = hexToRgba(currentZone.color, 0.4); ctx.lineWidth = 12; const spacing = 24; const speed = 0.025; const offset = (time * speed) % spacing;
+                ctx.beginPath(); for (let i = -maxDim; i <= maxDim; i += spacing) { ctx.moveTo(-maxDim, i + offset); ctx.lineTo(maxDim, i + offset); } ctx.stroke(); ctx.restore();
+            }
+            ctx.restore(); ctx.beginPath(); if (currentZone.shape === 'circle') ctx.arc(currentZone.x, currentZone.y, currentZone.r, 0, Math.PI*2); else if (currentZone.shape === 'rect') ctx.rect(currentZone.x, currentZone.y, currentZone.w, currentZone.h);
+            ctx.strokeStyle = currentZone.color; ctx.lineWidth = currentZone.bold ? 4 : 2; ctx.stroke();
+        }
+        
+        if (currentLine && transitionState === 0) { drawSegment(ctx, currentLine.x1, currentLine.y1, currentLine.x2, currentLine.y2, currentLine.color, currentLine.bold, currentLine.scale, time, currentLine.invisible); }
+        if (currentDrawing && transitionState === 0) { ctx.beginPath(); ctx.moveTo(currentDrawing.points[0].x, currentDrawing.points[0].y); for(let i=1; i<currentDrawing.points.length; i++) ctx.lineTo(currentDrawing.points[i].x, currentDrawing.points[i].y); ctx.strokeStyle = currentDrawing.color; ctx.lineWidth = currentDrawing.bold ? 4 : 2; ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.stroke(); }
+        if (currentMultiLine && transitionState === 0) {
+            for (let i = 0; i < currentMultiLine.points.length - 1; i++) { drawSegment(ctx, currentMultiLine.points[i].x, currentMultiLine.points[i].y, currentMultiLine.points[i+1].x, currentMultiLine.points[i+1].y, currentMultiLine.color, currentMultiLine.bold, currentMultiLine.scale, time, currentMultiLine.invisible); }
+            const lastPt = currentMultiLine.points[currentMultiLine.points.length - 1]; drawSegment(ctx, lastPt.x, lastPt.y, mouseX, mouseY, currentMultiLine.color, currentMultiLine.bold, currentMultiLine.scale, time, currentMultiLine.invisible);
+            const canClose = Math.hypot(mouseX - lastPt.x, mouseY - lastPt.y) < 20 && currentMultiLine.points.length >= 2; ctx.beginPath(); ctx.arc(lastPt.x, lastPt.y, 6, 0, Math.PI*2); ctx.fillStyle = canClose ? '#00ff00' : currentMultiLine.color;
+            if (canClose) { ctx.shadowColor = '#00ff00'; ctx.shadowBlur = 10; } ctx.fill(); if (canClose) { ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 2; ctx.stroke(); } ctx.shadowBlur = 0;
+        }
+
+        if (transitionState === 0) {
+            for (let i = activePings.length - 1; i >= 0; i--) {
+                let p = activePings[i]; p.radius += 2.5; p.alpha -= 0.015; if (p.alpha <= 0) { activePings.splice(i, 1); continue; }
+                ctx.save(); ctx.beginPath(); ctx.arc(p.x, p.y, p.radius, 0, Math.PI*2); ctx.strokeStyle = hexToRgba(p.color, p.alpha); ctx.lineWidth = 4; ctx.stroke();
+                ctx.beginPath(); ctx.arc(p.x, p.y, 4, 0, Math.PI*2); ctx.fillStyle = hexToRgba(p.color, p.alpha); ctx.fill(); ctx.restore();
+            }
+        }
+
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        const sX = (mouseX - view.x) * view.z, sY = (mouseY - view.y) * view.z;
+        const isMGRS = document.getElementById('mgrsCheck').checked;
+        if (showGrid && isMGRS && !isRecordingIntro && transitionState === 0 && mouseX > 0 && mouseY > 0) {
+            let mapW = canvas.width, mapH = canvas.height, stX = 0, stY = 0;
+            if (backgroundImage) {
+               let iR = backgroundImage.width / backgroundImage.height; let cR = canvas.width / canvas.height;
+               if (iR > cR) { mapW = canvas.width; mapH = canvas.width / iR; stY = (canvas.height - mapH)/2; } else { mapH = canvas.height; mapW = canvas.height * iR; stX = (canvas.width - mapW)/2; }
+            }
+            let cSize = mapW / (gridDivisions[Math.min(currentCellSizeIdx, gridDivisions.length - 1)] || 24);
+            let cCol = Math.floor((mouseX - stX) / cSize); let cRow = Math.floor((mouseY - stY) / cSize);
+            
+            if (cCol >= 0 && cRow >= 0 && mouseX >= stX && mouseX <= stX + mapW && mouseY >= stY && mouseY <= stY + mapH) {
+                let gPrefix = document.getElementById('mgrsPrefix').value;
+                let mgrsStr = `${gPrefix} ${String(cCol).padStart(2,'0')} ${String(cRow).padStart(2,'0')}`.trim();
+                ctx.save(); ctx.font = "bold 14px 'Courier New', Courier, monospace"; let tw = ctx.measureText(mgrsStr).width;
+                let boxX = sX + 15; let boxY = sY + 15;
+                if (boxX + tw + 16 > canvas.width) boxX = sX - tw - 25; if (boxY + 26 > canvas.height) boxY = sY - 35;
+                ctx.fillStyle = "rgba(10, 12, 16, 0.9)"; ctx.strokeStyle = "#6DA4CF"; ctx.lineWidth = 1; ctx.fillRect(boxX, boxY, tw + 16, 26); ctx.strokeRect(boxX, boxY, tw + 16, 26);
+                ctx.fillStyle = "#ffcc00"; ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.fillText(mgrsStr, boxX + 8, boxY + 13); ctx.restore();
+            }
+        }
+
+        if (currentHoverTarget && !isDragging && mode !== 'line' && mode !== 'zone' && mode !== 'draw' && mode !== 'ping' && transitionState === 0 && !isRecordingIntro) {
+            ctx.save(); 
+            if (currentHoverTarget.imgData) {
+                if (!currentHoverTarget.imgObj) { currentHoverTarget.imgObj = new Image(); currentHoverTarget.imgObj.src = currentHoverTarget.imgData; }
+                if (currentHoverTarget.imgObj.complete) {
+                    const drawW = 600; const drawH = (currentHoverTarget.imgObj.height / currentHoverTarget.imgObj.width) * drawW;
+                    let tX = sX + 20; let tY = sY + 20;
+                    if (tX + drawW > canvas.width) tX = sX - drawW - 20; if (tY + drawH > canvas.height) tY = sY - drawH - 20;
+                    ctx.shadowColor = currentHoverTarget.color; ctx.shadowBlur = 20; ctx.fillStyle = "rgba(10, 16, 24, 0.95)"; ctx.strokeStyle = currentHoverTarget.color; ctx.lineWidth = 3;
+                    ctx.fillRect(tX, tY, drawW, drawH); ctx.strokeRect(tX, tY, drawW, drawH); ctx.shadowBlur = 0; ctx.drawImage(currentHoverTarget.imgObj, tX, tY, drawW, drawH);
+                    if (currentHoverTarget.description) { ctx.fillStyle = "rgba(0,0,0,0.8)"; ctx.fillRect(tX, tY + drawH - 30, drawW, 30); ctx.font = "bold 13px 'Courier New', Courier, monospace"; ctx.fillStyle = "#ffffff"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(currentHoverTarget.description, tX + drawW/2, tY + drawH - 15); }
+                }
+            } 
+            else if (currentHoverTarget.description && currentHoverTarget.description.trim() !== "") {
+                ctx.font = "bold 13px 'Courier New', Courier, monospace"; const pad = 12; const txtW = ctx.measureText(currentHoverTarget.description).width; const bW = txtW + pad * 2; const bH = 34;
+                let tX = sX + 15; let tY = sY + 15;
+                if (tX + bW > canvas.width) tX = sX - bW - 10; if (tY + bH > canvas.height) tY = sY - bH - 10;
+                ctx.shadowColor = currentHoverTarget.color; ctx.shadowBlur = 15; ctx.fillStyle = "rgba(0, 0, 0, 0.85)"; ctx.strokeStyle = currentHoverTarget.color; ctx.lineWidth = 2;
+                ctx.fillRect(tX, tY, bW, bH); ctx.strokeRect(tX, tY, bW, bH); ctx.shadowBlur = 0; ctx.fillStyle = "#ffffff"; ctx.textAlign = "left"; ctx.textBaseline = "middle";
+                ctx.fillText(currentHoverTarget.description, tX + pad, tY + bH/2);
+            }
+            ctx.restore();
+        }
+
+        if (saveMessageAlpha > 0) {
+            ctx.save(); ctx.globalAlpha = saveMessageAlpha; ctx.fillStyle = '#00e64d'; ctx.font = "bold 14px 'Courier New', Courier, monospace";
+            ctx.textAlign = "right"; ctx.textBaseline = "top"; ctx.fillText("[ SYSTEM AUTO-SAVED ]", canvas.width - 20, 20); ctx.restore();
+            saveMessageAlpha -= 0.005; 
+        }
+
+        drawTransitionOverlay();
+        nextFrame();
+    }
+    
+    syncPhasePointers();
+    requestAnimationFrame(animate);
+</script>
+
+</body>
+</html>
