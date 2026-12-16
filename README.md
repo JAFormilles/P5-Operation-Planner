@@ -2,7 +2,7 @@
 
 A map planner for BRM5 operations. Put down units, draw routes, split the plan into phases, then play it back or record it for the briefing.
 
-It is a single file. Open `RoTac.html` in a desktop browser. There is nothing to install.
+It is a single file. Open `index.html` in a desktop browser. There is nothing to install.
 
 ## Quick start
 
